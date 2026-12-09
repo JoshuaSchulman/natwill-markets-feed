@@ -1,14 +1,16 @@
 {
-  "GENERATED_AT": "2026-12-09T11:05:58-05:00",
+  "GENERATED_AT": "2026-12-09T12:06:17-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a",
-    "11:00a"
+    "11:00a",
+    "12:00p"
   ],
   "TAPE_NOTES": [
     "tens dip to 4.98% into the Fed, VIX eases to 21, S&P +0.3%",
-    "tens hold 4.98% into the Fed as S&P trims gains to +0.1%, VIX sticks near 21"
+    "tens hold 4.98% into the Fed as S&P trims gains to +0.1%, VIX sticks near 21",
+    "tens slip to 4.97% two hours before the Fed, S&P turns -0.2%, VIX holds 21"
   ],
   "MARKS": [
     {
@@ -18,31 +20,33 @@
     }
   ],
   "UST10": {
-    "close": 4.98,
-    "display": "4.98%",
-    "chg_bp": -3,
+    "close": 4.965,
+    "display": "4.97%",
+    "chg_bp": -4,
     "tape": [
       4.98,
-      4.98
+      4.98,
+      4.97
     ],
-    "as_of": "Dec 9 10:49a print",
+    "as_of": "Dec 9 11:50a print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7267.5,
+    "close": 7240.69,
     "prior_close": 7257.08,
     "tape": [
       7281.14,
-      7267.5
+      7267.5,
+      7240.69
     ],
-    "as_of": "Dec 9 11:05a print",
+    "as_of": "Dec 9 12:05p print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,267.50",
-      "chg": 0.14,
+      "val": "7,240.69",
+      "chg": -0.23,
       "unit": "%",
       "history": [
         7753.67,
@@ -129,15 +133,15 @@
         7651.49,
         7641.06,
         7681.35,
-        7267.5
+        7240.69
       ],
-      "as_of": "Dec 9 11:05a print",
+      "as_of": "Dec 9 12:05p print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,120.21",
-      "chg": 0.39,
+      "val": "23,983.17",
+      "chg": -0.18,
       "unit": "%",
       "history": [
         27044.52,
@@ -224,15 +228,15 @@
         26039.63,
         25972.09,
         26162.14,
-        24120.21
+        23983.17
       ],
-      "as_of": "Dec 9 11:05a print",
+      "as_of": "Dec 9 12:05p print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "50,753.45",
-      "chg": 0.03,
+      "val": "50,621.44",
+      "chg": -0.23,
       "unit": "%",
       "history": [
         51989.14,
@@ -319,9 +323,9 @@
         52749.4,
         52715.78,
         52607.62,
-        50753.45
+        50621.44
       ],
-      "as_of": "Dec 9 11:05a print",
+      "as_of": "Dec 9 12:05p print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
@@ -429,8 +433,8 @@
     },
     {
       "sym": "VIX",
-      "val": 21.11,
-      "chg": -3.29,
+      "val": 21.32,
+      "chg": -2.34,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -496,15 +500,15 @@
         15.63,
         15.41,
         16.68,
-        21.11
+        21.32
       ],
-      "as_of": "Dec 9 10:49a print",
+      "as_of": "Dec 9 11:50a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "4.98%",
-      "chg": -3,
+      "val": "4.97%",
+      "chg": -4,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -585,9 +589,9 @@
         5.13,
         5.15,
         4.97,
-        4.98
+        4.97
       ],
-      "as_of": "Dec 9 10:49a print",
+      "as_of": "Dec 9 11:50a print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -623,8 +627,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.35",
-      "chg": -2,
+      "val": "5.33",
+      "chg": -3,
       "unit": " bp",
       "history": [
         5.31,
@@ -707,17 +711,17 @@
         5.32,
         5.3,
         5.29,
-        5.35
+        5.33
       ],
-      "as_of": "Dec 9 10:50a print",
+      "as_of": "Dec 9 11:50a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.83,
-    "ten": 4.98,
-    "thirty": 5.35,
-    "as_of": "10-yr, 30-yr Dec 9 10:50a print; 2-yr Dec 8 close, per treasury.gov"
+    "ten": 4.965,
+    "thirty": 5.33,
+    "as_of": "10-yr, 30-yr Dec 9 11:50a print; 2-yr Dec 8 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -822,9 +826,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is holding 4.98% late morning, 48 bp over our 4.50 percent underwriting base: price every quote off that print.",
-    "VIX is at 21, still over the 20 tripwire, with the Fed three hours out: keep the 20 bp lock trigger in view.",
+    "The ten-year is at 4.97% at noon, 47 bp over our 4.50 percent underwriting base: price every quote off that print.",
+    "VIX is at 21, still over the 20 tripwire, with the Fed two hours out: keep the 20 bp lock trigger in view.",
     "The Fed decides at 2 p.m. today and November CPI lands tomorrow at 8:30: cost of capital moves on both, so hold locks tight."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.98 percent, 48 basis points over our base, with VIX at 21 ahead of today's 2 p.m. Fed decision."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.97 percent, 47 basis points over our base, with VIX at 21 two hours before today's 2 p.m. Fed decision."
 }
