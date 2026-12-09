@@ -1,12 +1,12 @@
 {
-  "GENERATED_AT": "2026-10-26T10:21:28-04:00",
+  "GENERATED_AT": "2026-12-09T10:03:59-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a"
   ],
   "TAPE_NOTES": [
-    "tens ease to 4.97%, crude 101, Dow +0.8% as buyers lead"
+    "tens dip to 4.98% into the Fed, VIX eases to 21, S&P +0.3%"
   ],
   "MARKS": [
     {
@@ -16,29 +16,29 @@
     }
   ],
   "UST10": {
-    "close": 4.97,
-    "display": "4.97%",
+    "close": 4.98,
+    "display": "4.98%",
     "chg_bp": -3,
     "tape": [
-      4.97
+      4.98
     ],
-    "as_of": "Oct 26 10:05a print",
+    "as_of": "Dec 9 10:03a print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7681.35,
-    "prior_close": 7623.68,
+    "close": 7281.14,
+    "prior_close": 7257.08,
     "tape": [
-      7681.35
+      7281.14
     ],
-    "as_of": "Oct 26 10:20a print",
+    "as_of": "Dec 9 10:03a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,681.35",
-      "chg": 0.76,
+      "val": "7,281.14",
+      "chg": 0.33,
       "unit": "%",
       "history": [
         7753.67,
@@ -124,15 +124,16 @@
         7669.08,
         7651.49,
         7641.06,
-        7681.35
+        7681.35,
+        7281.14
       ],
-      "as_of": "Oct 26 10:20a print",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "26,162.14",
-      "chg": 0.8,
+      "val": "24,122.19",
+      "chg": 0.4,
       "unit": "%",
       "history": [
         27044.52,
@@ -218,15 +219,16 @@
         26136.05,
         26039.63,
         25972.09,
-        26162.14
+        26162.14,
+        24122.19
       ],
-      "as_of": "Oct 26 10:20a print",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "52,607.62",
-      "chg": 0.75,
+      "val": "50,907.77",
+      "chg": 0.33,
       "unit": "%",
       "history": [
         51989.14,
@@ -312,15 +314,16 @@
         52809.54,
         52749.4,
         52715.78,
-        52607.62
+        52607.62,
+        50907.77
       ],
-      "as_of": "Oct 26 10:20a print",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 100.95,
-      "chg": -2.25,
+      "val": null,
+      "chg": null,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -417,13 +420,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Oct 26 10:10a print",
+      "as_of": "Dec 9 pending, unverified",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": null,
-      "chg": -3.64,
+      "val": 21.05,
+      "chg": -3.57,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -488,14 +491,15 @@
         15.27,
         15.63,
         15.41,
-        16.68
+        16.68,
+        21.05
       ],
-      "as_of": "Oct 26 pending, unverified",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "4.97%",
+      "val": "4.98%",
       "chg": -3,
       "unit": " bp",
       "inverse": true,
@@ -576,14 +580,15 @@
         5.14,
         5.13,
         5.15,
-        4.97
+        4.97,
+        4.98
       ],
-      "as_of": "Oct 26 10:05a print",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
       "sym": "2-YR",
-      "val": "4.69%",
+      "val": "4.83%",
       "chg": 4,
       "unit": " bp",
       "history": [
@@ -606,15 +611,16 @@
         4.74,
         4.77,
         4.81,
-        4.65
+        4.65,
+        4.83
       ],
-      "as_of": "Oct 23 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
+      "as_of": "Dec 8 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "30-YR",
-      "val": "5.29",
-      "chg": -3,
+      "val": "5.36",
+      "chg": -1,
       "unit": " bp",
       "history": [
         5.31,
@@ -696,17 +702,18 @@
         5.48,
         5.32,
         5.3,
-        5.29
+        5.29,
+        5.36
       ],
-      "as_of": "Oct 26 10:05a print",
+      "as_of": "Dec 9 10:03a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
-    "two": 4.69,
-    "ten": 4.97,
-    "thirty": 5.29,
-    "as_of": "10-yr, 30-yr Oct 26 10:05a print; 2-yr Oct 23 close, per treasury.gov"
+    "two": 4.83,
+    "ten": 4.98,
+    "thirty": 5.36,
+    "as_of": "10-yr, 30-yr Dec 9 10:03a print; 2-yr Dec 8 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -752,8 +759,8 @@
       "fallback_as_of": null
     },
     "fedwatch": {
-      "value": 17,
-      "as_of": "Oct 20, per CME FedWatch",
+      "value": null,
+      "as_of": "Dec 9 pending, unverified",
       "url": "https://www.noradarealestate.com/blog/interest-rate-predictions-october-2026/"
     },
     "mode": "hybrid"
@@ -801,14 +808,19 @@
   "EVENTS": [
     {
       "label": "FOMC decision",
-      "at": "2026-10-28T14:00:00-04:00",
+      "at": "2026-12-09T14:00:00-05:00",
+      "tier1": true
+    },
+    {
+      "label": "November CPI",
+      "at": "2026-12-10T08:30:00-05:00",
       "tier1": true
     }
   ],
   "CALL_LINES": [
-    "The ten-year is at 4.97% this morning, 47 bp wide of our 4.50 percent underwriting base: price off that print.",
-    "Crude is near 101, 6 dollars over the 95 tripwire: oil keeps the long end under pressure.",
-    "The Fed decides Wednesday and FedWatch last had a hike at 17 percent: cost of capital is the story, keep the 20 bp lock trigger in view."
+    "The ten-year is at 4.98% this morning, 48 bp over our 4.50 percent underwriting base: price every quote off that print.",
+    "VIX is at 21, over the 20 tripwire, heading into a 2 p.m. Fed decision: keep the 20 bp lock trigger in view.",
+    "The Fed decides at 2 p.m. today and November CPI lands tomorrow at 8:30: cost of capital moves on both, so hold locks tight."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.97 percent, 47 basis points over our base, with crude near 101 ahead of Wednesday's Fed decision."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.98 percent, 48 basis points over our base, with VIX at 21 ahead of today's Fed decision."
 }
