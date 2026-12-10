@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-09T17:04:59-05:00",
+  "GENERATED_AT": "2026-12-10T06:05:04-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -444,13 +444,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 9 4:54p print failed cross-check, unverified",
+      "as_of": "Dec 10 5:54a print failed cross-check, unverified",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 21.5,
-      "chg": -1.51,
+      "val": 21.52,
+      "chg": 3.81,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -518,7 +518,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 9 3:49p print, unverified",
+      "as_of": "Dec 10 5:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -844,9 +844,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.92% today per Treasury, down 9 bp on the Fed and 42 bp over our 4.50 percent underwriting base: price every quote off that close.",
-    "The S&P finished flat at 7,258 after a post-Fed dip and VIX sits at 21.5, over the 20 tripwire: keep the 20 bp lock trigger in view.",
-    "November CPI lands tomorrow at 8:30 with 2s10s at 14 bp: cost of capital moves on that print, so lock where the lower ten-year works."
+    "The ten-year sits at 4.92% off yesterday's Treasury close, 42 bp over our 4.50 percent underwriting base: price every quote off that level into the open.",
+    "November CPI hits at 8:30 this morning and VIX is 21.5 pre-market, over the 20 tripwire: keep the 20 bp lock trigger in view.",
+    "2s10s is at 14 bp after the Fed: a hot CPI print moves cost of capital fast, so lock where the 4.92 ten-year works."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, with November CPI on deck tomorrow at 8:30."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, with November CPI at 8:30 this morning."
 }
