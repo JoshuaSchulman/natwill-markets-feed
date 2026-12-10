@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-10T16:06:04-05:00",
+  "GENERATED_AT": "2026-12-10T17:06:23-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -18,7 +18,7 @@
     "selloff deepens again, S&P -2.5% and Dow -2.8% while tens hold 4.92%",
     "Nasdaq catches down to -2.8%, S&P -2.7% and Dow -2.8% while tens pin 4.92%",
     "tens tick up to 4.93% as the selloff holds, S&P -2.7% and Dow -2.8%",
-    "tens hold 4.93% into the bell as S&P closes -2.9% and Dow -3.1%"
+    "tens settle 4.93% per Treasury as S&P closes -2.9%, Nasdaq -3.0%, Dow -3.1%"
   ],
   "MARKS": [
     {
@@ -28,7 +28,7 @@
     }
   ],
   "UST10": {
-    "close": 4.929,
+    "close": 4.93,
     "display": "4.93%",
     "chg_bp": 1,
     "tape": [
@@ -40,8 +40,8 @@
       4.93,
       4.93
     ],
-    "as_of": "Dec 10 2:59p print",
-    "url": "https://finance.yahoo.com/quote/%5ETNX/"
+    "as_of": "Dec 10 close, per treasury.gov",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   "SPX": {
     "close": 7046.57,
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 3:55p print",
+      "as_of": "Dec 10 4:55p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 10 3:50p print unverified",
+      "as_of": "pending, Dec 10 close unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -611,13 +611,13 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 10 2:59p print",
-      "url": "https://finance.yahoo.com/quote/%5ETNX/"
+      "as_of": "Dec 10 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "2-YR",
       "val": "4.78%",
-      "chg": -5,
+      "chg": 0,
       "unit": " bp",
       "history": [
         4.67,
@@ -641,9 +641,10 @@
         4.81,
         4.65,
         4.83,
+        4.78,
         4.78
       ],
-      "as_of": "Dec 9 close, per treasury.gov",
+      "as_of": "Dec 10 close, per treasury.gov",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -735,15 +736,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 10 2:59p print",
-      "url": "https://finance.yahoo.com/quote/%5ETYX/"
+      "as_of": "Dec 10 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
   "CURVE": {
     "two": 4.78,
-    "ten": 4.929,
+    "ten": 4.93,
     "thirty": 5.3,
-    "as_of": "Dec 10 2:59p print, 2-yr Dec 9 close per treasury.gov"
+    "as_of": "Dec 10 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -839,20 +840,15 @@
   ],
   "EVENTS": [
     {
-      "label": "FOMC decision",
-      "at": "2026-12-09T14:00:00-05:00",
-      "tier1": true
-    },
-    {
       "label": "November CPI",
       "at": "2026-12-10T08:30:00-05:00",
       "tier1": true
     }
   ],
   "CALL_LINES": [
-    "The ten-year finished the session at 4.93%, up 1 bp on the day and 43 bp over our 4.50 base: price every quote off that level.",
-    "Equities closed hard lower on the hot November CPI, S&P down 2.9%, Nasdaq down 3.0% and the Dow down 3.1%, while tens held flat: risk repriced, money did not.",
-    "WTI settles near $81, well under the $95 tripwire: rates, not oil, set cost of capital, so lock where a 4.93 ten-year works."
+    "The ten-year closed at 4.93% per Treasury, up 1 bp on the day and 43 bp over our 4.50 base: price every quote off that level.",
+    "Equities took the hot November CPI hard, S&P down 2.9%, Nasdaq down 3.0% and the Dow down 3.1%, while tens barely moved: risk repriced, money did not.",
+    "The curve held at 15 bp on 2s10s with the two-year at 4.78%: the front end is not giving relief, so lock where a 4.93 ten-year works."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the hot CPI day at 4.93%, 43 basis points over our base, with the S&P down 2.9%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the hot CPI day at 4.93% per Treasury, 43 basis points over our base, with the S&P down 2.9%."
 }
