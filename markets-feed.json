@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-10T06:05:04-05:00",
+  "GENERATED_AT": "2026-12-10T07:05:52-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -444,13 +444,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 5:54a print failed cross-check, unverified",
+      "as_of": "Dec 10 6:55a print failed cross-check, unverified",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 21.52,
-      "chg": 3.81,
+      "val": 21.53,
+      "chg": 3.86,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -518,7 +518,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 10 5:49a print",
+      "as_of": "Dec 10 6:50a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -845,8 +845,8 @@
   ],
   "CALL_LINES": [
     "The ten-year sits at 4.92% off yesterday's Treasury close, 42 bp over our 4.50 percent underwriting base: price every quote off that level into the open.",
-    "November CPI hits at 8:30 this morning and VIX is 21.5 pre-market, over the 20 tripwire: keep the 20 bp lock trigger in view.",
-    "2s10s is at 14 bp after the Fed: a hot CPI print moves cost of capital fast, so lock where the 4.92 ten-year works."
+    "November CPI hits at 8:30 and VIX is 21.5 pre-market, still over the 20 tripwire: the 20 bp lock trigger is live on a hot print.",
+    "2s10s sits at 14 bp after the Fed: if CPI runs hot, cost of capital reprices before lunch, so lock where the 4.92 ten-year works."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, with November CPI at 8:30 this morning."
 }
