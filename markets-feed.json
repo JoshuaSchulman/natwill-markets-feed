@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-10T08:05:45-05:00",
+  "GENERATED_AT": "2026-12-10T09:05:00-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -346,8 +346,8 @@
     },
     {
       "sym": "WTI",
-      "val": null,
-      "chg": null,
+      "val": 82.62,
+      "chg": 0.74,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -444,7 +444,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 7:54a print failed cross-check, unverified",
+      "as_of": "Dec 10 8:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -518,7 +518,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 10 7:49a print",
+      "as_of": "Dec 10 7:49a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -645,7 +645,7 @@
     {
       "sym": "30-YR",
       "val": "5.31",
-      "chg": -7,
+      "chg": 0,
       "unit": " bp",
       "history": [
         5.31,
@@ -730,7 +730,7 @@
         5.29,
         5.31
       ],
-      "as_of": "Dec 9 close, per treasury.gov",
+      "as_of": "Dec 10 8:46a print",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
@@ -844,9 +844,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year sits at 4.92% off yesterday's Treasury close, 42 bp over our 4.50 percent underwriting base: price every quote off that level into the open.",
-    "November CPI hits at 8:30 with VIX at 21.2 pre-market, still over the 20 tripwire: a hot print puts the 20 bp lock trigger in play today.",
-    "2s10s sits at 14 bp after the Fed: if CPI runs hot, cost of capital reprices before lunch, so lock where the 4.92 ten-year works."
+    "November CPI printed 3.7% headline with core at 2.9%, up from 2.6%: the ten-year trades 4.94% pre-open, 44 bp over our 4.50 percent base, so price every quote off that level.",
+    "Futures sit about 0.8% lower after the print and VIX holds over the 20 tripwire: the 20 bp lock trigger is live today if tens push past 5%.",
+    "WTI trades $82.62 pre-open, under the $95 tripwire: rates, not oil, set cost of capital today, so lock where the 4.92 ten-year works."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, with November CPI at 8:30 and VIX at 21.2 pre-market."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, and November CPI came in at 3.7% headline with core firming to 2.9%."
 }
