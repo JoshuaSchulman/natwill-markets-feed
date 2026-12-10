@@ -1,24 +1,12 @@
 {
-  "GENERATED_AT": "2026-12-10T09:05:00-05:00",
+  "GENERATED_AT": "2026-12-10T10:05:01-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a",
-    "11:00a",
-    "12:00p",
-    "1:00p",
-    "2:00p",
-    "3:00p",
-    "4:00p"
+    "10:00a"
   ],
   "TAPE_NOTES": [
-    "tens dip to 4.98% into the Fed, VIX eases to 21, S&P +0.3%",
-    "tens hold 4.98% into the Fed as S&P trims gains to +0.1%, VIX sticks near 21",
-    "tens slip to 4.97% two hours before the Fed, S&P turns -0.2%, VIX holds 21",
-    "tens ease to 4.96% an hour before the Fed, S&P holds -0.2%, VIX near 21.4",
-    "tens back up to 4.97% into the 2 p.m. Fed, S&P slides to -0.45%, VIX 21.4",
-    "tens drop to 4.93% in the Fed aftermath, S&P -0.5%, 30s ease to 5.30%",
-    "tens settle 4.92% post-Fed, S&P claws back to flat, VIX holds 21.5"
+    "tens back up to 4.98% on the hot CPI, S&P -0.8% as the Dow leads losses at -1.7%"
   ],
   "MARKS": [
     {
@@ -28,41 +16,29 @@
     }
   ],
   "UST10": {
-    "close": 4.92,
-    "display": "4.92%",
-    "chg_bp": -9,
+    "close": 4.98,
+    "display": "4.98%",
+    "chg_bp": 6,
     "tape": [
-      4.98,
-      4.98,
-      4.97,
-      4.96,
-      4.97,
-      4.93,
-      4.92
+      4.98
     ],
-    "as_of": "Dec 9 close, per treasury.gov",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    "as_of": "Dec 10 9:49a print",
+    "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7258.07,
-    "prior_close": 7257.08,
+    "close": 7197.37,
+    "prior_close": 7258.07,
     "tape": [
-      7281.14,
-      7267.5,
-      7240.69,
-      7239.31,
-      7224.61,
-      7221.57,
-      7258.07
+      7197.37
     ],
-    "as_of": "Dec 9 close",
+    "as_of": "Dec 10 10:04a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,258.07",
-      "chg": 0.01,
+      "val": "7,197.37",
+      "chg": -0.84,
       "unit": "%",
       "history": [
         7753.67,
@@ -151,13 +127,13 @@
         7681.35,
         7258.07
       ],
-      "as_of": "Dec 9 close",
+      "as_of": "Dec 10 10:04a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,063.38",
-      "chg": 0.16,
+      "val": "23,965.27",
+      "chg": -0.41,
       "unit": "%",
       "history": [
         27044.52,
@@ -246,13 +222,13 @@
         26162.14,
         24063.38
       ],
-      "as_of": "Dec 9 close",
+      "as_of": "Dec 10 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "50,735.17",
-      "chg": -0.01,
+      "val": "49,889.73",
+      "chg": -1.67,
       "unit": "%",
       "history": [
         51989.14,
@@ -341,13 +317,13 @@
         52607.62,
         50735.17
       ],
-      "as_of": "Dec 9 close",
+      "as_of": "Dec 10 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 82.62,
-      "chg": 0.74,
+      "val": 82.95,
+      "chg": 1.15,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -444,7 +420,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 8:54a print",
+      "as_of": "Dec 10 9:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -523,8 +499,8 @@
     },
     {
       "sym": "10-YR",
-      "val": "4.92%",
-      "chg": -9,
+      "val": "4.98%",
+      "chg": 6,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -607,8 +583,8 @@
         4.97,
         4.92
       ],
-      "as_of": "Dec 9 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 10 9:49a print",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
       "sym": "2-YR",
@@ -644,8 +620,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.31",
-      "chg": 0,
+      "val": "5.34",
+      "chg": 3,
       "unit": " bp",
       "history": [
         5.31,
@@ -730,15 +706,15 @@
         5.29,
         5.31
       ],
-      "as_of": "Dec 10 8:46a print",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 10 9:47a print",
+      "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.78,
-    "ten": 4.92,
-    "thirty": 5.31,
-    "as_of": "Dec 9 close, per treasury.gov"
+    "ten": 4.98,
+    "thirty": 5.34,
+    "as_of": "Dec 10 9:49a print, 2-yr Dec 9 close per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -844,9 +820,9 @@
     }
   ],
   "CALL_LINES": [
-    "November CPI printed 3.7% headline with core at 2.9%, up from 2.6%: the ten-year trades 4.94% pre-open, 44 bp over our 4.50 percent base, so price every quote off that level.",
-    "Futures sit about 0.8% lower after the print and VIX holds over the 20 tripwire: the 20 bp lock trigger is live today if tens push past 5%.",
-    "WTI trades $82.62 pre-open, under the $95 tripwire: rates, not oil, set cost of capital today, so lock where the 4.92 ten-year works."
+    "The ten-year trades 4.98% this morning, up 6 bp on yesterday's 4.92 close and 48 bp over our 4.50 base: price every quote off that level.",
+    "Tens sit 2 bp under 5% with the S&P down 0.8% after the hot CPI print: the 20 bp lock trigger is live today if tens clear 5%.",
+    "WTI trades $82.95, well under the $95 tripwire: rates, not oil, set cost of capital today, so lock where a 4.98 ten-year works."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.92 percent after the Fed, 42 basis points over our base, and November CPI came in at 3.7% headline with core firming to 2.9%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 4.98% after November CPI printed 3.7% headline with core at 2.9%, 48 basis points over our base."
 }
