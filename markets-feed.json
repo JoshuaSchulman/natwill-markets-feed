@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-11T07:05:47-05:00",
+  "GENERATED_AT": "2026-12-11T08:05:10-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 81.45,
-      "chg": -0.68,
+      "val": 77.83,
+      "chg": -4.98,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 4:55p print, unverified",
+      "as_of": "Dec 11 7:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 11 overnight print unverified",
+      "as_of": "pending, Dec 11 7:50a print unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -846,9 +846,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year goes into Friday at 4.93% per Treasury, 43 bp over our 4.50 base: every quote today prices off that level, not off hope.",
-    "Thursday the hot November CPI took the S&P down 2.9% while tens moved 1 bp: equities repriced risk, the cost of money held.",
-    "2s10s sits at 15 bp with the two-year at 4.78%: the front end offers no relief, so lock any deal that works at a 4.93 ten-year."
+    "The ten-year goes into Friday at 4.93% per Treasury, 43 bp over our 4.50 base: price every quote today off that number.",
+    "Crude is off almost 5% overnight to $77.83: lower oil takes pressure off inflation, but the ten-year has not given back a basis point yet.",
+    "2s10s holds at 15 bp with the two-year at 4.78%: no relief from the front end, so lock any deal that works at a 4.93 ten-year."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens Friday at 4.93% per Treasury, 43 basis points over our base, after a 2.9% S&P drawdown on CPI."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens Friday at 4.93% per Treasury, 43 basis points over our base, with crude down almost 5% overnight."
 }
