@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-10T17:06:23-05:00",
+  "GENERATED_AT": "2026-12-11T06:05:09-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 10 4:55p print",
+      "as_of": "Dec 10 4:55p print, unverified",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 10 close unverified",
+      "as_of": "pending, Dec 11 overnight print unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -846,9 +846,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.93% per Treasury, up 1 bp on the day and 43 bp over our 4.50 base: price every quote off that level.",
-    "Equities took the hot November CPI hard, S&P down 2.9%, Nasdaq down 3.0% and the Dow down 3.1%, while tens barely moved: risk repriced, money did not.",
-    "The curve held at 15 bp on 2s10s with the two-year at 4.78%: the front end is not giving relief, so lock where a 4.93 ten-year works."
+    "The ten-year goes into Friday at 4.93% per Treasury, 43 bp over our 4.50 base: every quote today prices off that level, not off hope.",
+    "Thursday the hot November CPI took the S&P down 2.9% while tens moved 1 bp: equities repriced risk, the cost of money held.",
+    "2s10s sits at 15 bp with the two-year at 4.78%: the front end offers no relief, so lock any deal that works at a 4.93 ten-year."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the hot CPI day at 4.93% per Treasury, 43 basis points over our base, with the S&P down 2.9%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens Friday at 4.93% per Treasury, 43 basis points over our base, after a 2.9% S&P drawdown on CPI."
 }
