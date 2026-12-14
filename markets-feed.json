@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-11T17:05:11-05:00",
+  "GENERATED_AT": "2026-12-14T06:05:10-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 76.97,
-      "chg": -6.03,
+      "val": 78.31,
+      "chg": 1.44,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 11 4:55p print",
+      "as_of": "Dec 14 5:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 11 4:15p print unverified",
+      "as_of": "pending, Dec 14 5:49a print unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -847,9 +847,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.88% per Treasury, 5 bp under Thursday and 38 bp over our 4.50 base: price every quote off 4.88.",
-    "The two-year closed at 4.74%, down 4 bp, and the long bond at 5.26%: the front end is easing faster than the ten-year, and that is our window.",
-    "Crude finished near $77, down 6% on the day, and the S&P closed up 0.3% at 7,066: lock anything that works at a 4.88 ten-year before Monday."
+    "The ten-year goes into Monday at 4.88% per Treasury, 38 bp over our 4.50 base: price every quote today off that number.",
+    "Crude is up about 1.4% overnight to $78.31 after Friday's 6% drop: watch whether oil gives back the inflation relief that pulled tens lower.",
+    "2s10s sits at 14 bp with the two-year at 4.74%: the front end is not bailing us out, so lock any deal that works at a 4.88 ten-year."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the week at 4.88% per Treasury, 38 basis points over our base, with crude down 6% on the day."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the week at 4.88% per Treasury, 38 basis points over our base, with crude up about 1.4% overnight."
 }
