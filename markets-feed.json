@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-14T07:05:58-05:00",
+  "GENERATED_AT": "2026-12-14T08:04:59-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 78.16,
-      "chg": 1.24,
+      "val": 77.72,
+      "chg": 0.67,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 14 6:54a print",
+      "as_of": "Dec 14 7:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -848,8 +848,8 @@
   ],
   "CALL_LINES": [
     "The ten-year goes into Monday at 4.88% per Treasury, 38 bp over our 4.50 base: price every quote today off that number.",
-    "Crude is up about 1.2% overnight to $78.16 after Friday's 6% drop: watch whether oil gives back the inflation relief that pulled tens lower.",
+    "Crude is up about 0.7% early to $77.72 after Friday's 6% drop: watch whether oil gives back the inflation relief that pulled tens lower.",
     "2s10s sits at 14 bp with the two-year at 4.74%: the front end is not bailing us out, so lock any deal that works at a 4.88 ten-year."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the week at 4.88% per Treasury, 38 basis points over our base, with crude up about 1.2% overnight."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the week at 4.88% per Treasury, 38 basis points over our base, with crude up about 0.7% early."
 }
