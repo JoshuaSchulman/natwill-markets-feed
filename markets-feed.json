@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-14T16:05:02-05:00",
+  "GENERATED_AT": "2026-12-14T17:06:01-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -18,7 +18,7 @@
     "tens hold 4.86% as S&P slides to -0.8%, Dow -0.8% and crude firms to $78",
     "tens hold 4.86% as S&P pares losses to -0.4%, Dow -0.5% and crude holds $78",
     "tens hold 4.86% as S&P slips back to -0.54%, Dow -0.54% and crude eases to $77.75",
-    "tens close 4.86% as S&P ends -1.15%, Dow -1% and crude holds $77.5"
+    "tens close 4.86% as S&P ends -1.15%, VIX jumps to 24.6 and crude holds $77.3"
   ],
   "MARKS": [
     {
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 77.52,
-      "chg": 0.41,
+      "val": 77.3,
+      "chg": 0.13,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 14 3:54p print",
+      "as_of": "Dec 14 4:55p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": null,
-      "chg": null,
+      "val": 24.61,
+      "chg": 5.85,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 14 3:50p print unverified",
+      "as_of": "Dec 14 close",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -849,8 +849,8 @@
   ],
   "CALL_LINES": [
     "The ten-year closed at 4.86% per Treasury, down 2 bp on the day and 36 bp over our 4.50 base: that is the rate every quote prices off tonight.",
-    "Stocks closed lower, S&P down 1.15% to 6,984.58 and NASDAQ down 1.18%, with crude steady at $77.52: risk-off bought only 2 bp of bond bid.",
-    "The two-year closed 4.72% and the long bond 5.24%, curve at 14 bp: the ten sits a basis point through the 4.85 tripwire, so lock any deal that works here."
+    "Stocks closed lower, S&P down 1.15% to 6,984.58, with VIX up to 24.61 and crude flat at $77.30: risk-off bought only 2 bp of bond bid.",
+    "The two-year closed 4.72% and the long bond 5.24%, curve at 14 bp: the ten sits a basis point through the 4.85 tripwire and VIX is through 20, so lock any deal that works here."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed 4.86% today, 36 basis points over our base, with stocks down more than 1% and crude steady."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed 4.86% today, 36 basis points over our base, with stocks down more than 1%, VIX at 24.61 and crude flat."
 }
