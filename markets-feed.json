@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-15T07:05:51-05:00",
+  "GENERATED_AT": "2026-12-15T08:05:00-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 76.99,
-      "chg": -0.68,
+      "val": 77.18,
+      "chg": -0.44,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 15 6:54a print",
+      "as_of": "Dec 15 7:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 15 6:49a print",
+      "as_of": "Dec 15 7:49a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -849,8 +849,8 @@
   ],
   "CALL_LINES": [
     "The ten-year sits at 4.86% into the open, 36 bp over our 4.50 base and a basis point through the 4.85 tripwire: that is the rate every quote prices off today.",
-    "Overnight tape is steadier: VIX eased to 23.95 and crude sits at $76.99, but stocks still carry yesterday's 1.15% drop into the bell.",
+    "Overnight tape is quiet: crude is at $77.18, off 0.4%, and VIX holds near 24, so stocks open still carrying yesterday's 1.15% drop.",
     "Retail sales hit tomorrow at 8:30: until then the curve sits at 14 bp with the two-year at 4.72%, so lock any deal that works at today's ten."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.86%, 36 basis points over our base, with VIX easing to 23.95 and crude at $76.99 overnight."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.86%, 36 basis points over our base, with crude at $77.18 and VIX near 24 overnight."
 }
