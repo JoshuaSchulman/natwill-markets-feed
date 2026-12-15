@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-15T16:06:12-05:00",
+  "GENERATED_AT": "2026-12-15T17:06:11-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 75.89,
-      "chg": -2.1,
+      "val": 76.14,
+      "chg": -1.78,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 15 3:55p print",
+      "as_of": "Dec 15 4:54p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, unverified",
+      "as_of": "Dec 15 close pending, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -850,7 +850,7 @@
   ],
   "CALL_LINES": [
     "The ten-year closed at 4.84% today, down 2 bp, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: price every quote off that number.",
-    "Equities sold into the bell: S&P closed down 1.30% at 6,893, Dow off 1.6%, NASDAQ down 0.9%, with crude at $75.89 and the thirty-year flat at 5.24%.",
+    "Equities sold into the bell: S&P closed down 1.30% at 6,893, Dow off 1.6%, NASDAQ down 0.9%, with crude off 1.8% at $76.14 and the thirty-year flat at 5.24%.",
     "The two-year fell 5 bp to 4.67%, steepening 2s10s to 17 bp: retail sales hit tomorrow at 8:30, so lock anything that works at a 4.84% ten before the print."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.84% today, 34 basis points over our base, with 2s10s at 17 bp."
