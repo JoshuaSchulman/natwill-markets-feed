@@ -1,24 +1,12 @@
 {
-  "GENERATED_AT": "2026-12-15T09:05:03-05:00",
+  "GENERATED_AT": "2026-12-15T10:06:06-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a",
-    "11:00a",
-    "12:00p",
-    "1:00p",
-    "2:00p",
-    "3:00p",
-    "4:00p"
+    "10:00a"
   ],
   "TAPE_NOTES": [
-    "tens tick up 1.5 bp to 4.895% as S&P adds 0.6% and crude firms ~1% to $78",
-    "tens ease to 4.89% as S&P cools to +0.4%, NASDAQ +0.8% and crude holds $78",
-    "tens slip to 4.85% as S&P flips to -0.25%, Dow -0.4% and crude eases to $77.6",
-    "tens hold 4.86% as S&P slides to -0.8%, Dow -0.8% and crude firms to $78",
-    "tens hold 4.86% as S&P pares losses to -0.4%, Dow -0.5% and crude holds $78",
-    "tens hold 4.86% as S&P slips back to -0.54%, Dow -0.54% and crude eases to $77.75",
-    "tens close 4.86% as S&P ends -1.15%, VIX jumps to 24.6 and crude holds $77.3"
+    "tens open 4.87%, up 1 bp, as S&P dips 0.1%, NASDAQ +0.4% and crude eases to $76.8"
   ],
   "MARKS": [
     {
@@ -28,41 +16,29 @@
     }
   ],
   "UST10": {
-    "close": 4.86,
-    "display": "4.86%",
-    "chg_bp": -2,
+    "close": 4.873,
+    "display": "4.87%",
+    "chg_bp": 1,
     "tape": [
-      4.89,
-      4.89,
-      4.85,
-      4.86,
-      4.86,
-      4.86,
-      4.86
+      4.87
     ],
-    "as_of": "Dec 14 close, per treasury.gov",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    "as_of": "Dec 15 9:50a print",
+    "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 6984.58,
-    "prior_close": 7066.17,
+    "close": 6980.03,
+    "prior_close": 6984.58,
     "tape": [
-      7111.68,
-      7094.5,
-      7048.79,
-      7012.24,
-      7038.56,
-      7027.72,
-      6984.58
+      6980.03
     ],
-    "as_of": "Dec 14 close",
+    "as_of": "Dec 15 10:05a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "6,984.58",
-      "chg": -1.15,
+      "val": "6,980.03",
+      "chg": -0.07,
       "unit": "%",
       "history": [
         7753.67,
@@ -152,13 +128,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 14 close",
+      "as_of": "Dec 15 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "23,308.75",
-      "chg": -1.18,
+      "val": "23,397.81",
+      "chg": 0.38,
       "unit": "%",
       "history": [
         27044.52,
@@ -248,13 +224,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 14 close",
+      "as_of": "Dec 15 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "48,499.55",
-      "chg": -1.01,
+      "val": "48,241.76",
+      "chg": -0.53,
       "unit": "%",
       "history": [
         51989.14,
@@ -344,13 +320,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 14 close",
+      "as_of": "Dec 15 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 76.77,
-      "chg": -0.97,
+      "val": 76.78,
+      "chg": -0.95,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +423,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 15 8:54a print",
+      "as_of": "Dec 15 9:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,13 +497,13 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 15 8:50a print",
+      "as_of": "Dec 15 8:50a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "4.86%",
-      "chg": -2,
+      "val": "4.87%",
+      "chg": 1,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -611,8 +587,8 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 14 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 15 9:50a print",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
       "sym": "2-YR",
@@ -736,15 +712,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 15 8:48a print",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 15 9:50a print",
+      "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.72,
-    "ten": 4.86,
-    "thirty": 5.24,
-    "as_of": "Dec 14 close, per treasury.gov"
+    "ten": 4.873,
+    "thirty": 5.261,
+    "as_of": "Dec 15 9:50a print; 2-yr Dec 14 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -848,9 +824,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year opens at 4.86% off yesterday's Treasury close, 36 bp over our 4.50 base and a basis point through the 4.85 tripwire: every quote today prices off that number.",
-    "Overnight tape is calmer: crude is at $76.77, off about 1%, VIX eases to 23.5, and the thirty-year ticks up to 5.26%.",
-    "Retail sales hit tomorrow at 8:30: the curve sits at 14 bp with the two-year at 4.72%, so lock any deal that works at today's ten before the print."
+    "The ten-year trades 4.87% after the open, up a basis point on the day, 37 bp over our 4.50 base and 2 bp through the 4.85 tripwire: price every quote off that number.",
+    "Equities are split: S&P flat at 6,980, NASDAQ up 0.4%, Dow down 0.5%, crude at $76.78 and the thirty-year at 5.26%.",
+    "Retail sales hit tomorrow at 8:30 with the curve near 15 bp: if a deal works at a 4.87% ten, lock it before the print."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.86%, 36 basis points over our base, with crude at $76.77 and VIX at 23.5 overnight."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 4.87% this morning, 37 basis points over our base, with crude at $76.78."
 }
