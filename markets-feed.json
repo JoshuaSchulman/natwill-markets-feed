@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-16T06:05:53-05:00",
+  "GENERATED_AT": "2026-12-16T07:05:03-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 76.86,
-      "chg": 1.03,
+      "val": 77.03,
+      "chg": 1.25,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 5:55a print",
+      "as_of": "Dec 16 6:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 16 pre-open pending, unverified",
+      "as_of": "Dec 16 6:49a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -849,9 +849,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year sits at 4.84% into the open, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: price every quote off that number.",
-    "November retail sales hit at 8:30 this morning: a hot print puts the ten through 4.85 and trips the wire, so lock anything that works at 4.84% before the release.",
-    "Crude is up 1% overnight at $76.86 after yesterday's 1.3% S&P selloff, with the two-year at 4.67% and 2s10s at 17 bp: the curve is steepening, not easing."
+    "The ten-year closed at 4.84% yesterday, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: price every quote off that number until the open says otherwise.",
+    "November retail sales hit at 8:30 this morning: a hot print pushes the ten through 4.85 and trips the wire, so lock anything that pencils at 4.84% before the release.",
+    "Crude is up 1.25% overnight at $77.03 after yesterday's 1.3% S&P selloff, with the two-year at 4.67% and 2s10s at 17 bp: the long end is not giving us relief."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.84%, 34 basis points over our base, with retail sales at 8:30."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.84%, 34 basis points over our base, with retail sales at 8:30 and crude at $77."
 }
