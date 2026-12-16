@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-16T08:06:04-05:00",
+  "GENERATED_AT": "2026-12-16T09:05:44-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 77.48,
-      "chg": 1.84,
+      "val": 78.05,
+      "chg": 2.59,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 7:55a print",
+      "as_of": "Dec 16 8:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -649,8 +649,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.24",
-      "chg": 0,
+      "val": "5.28",
+      "chg": 4,
       "unit": " bp",
       "history": [
         5.31,
@@ -736,8 +736,8 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 15 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 16 8:49a print",
+      "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
@@ -849,9 +849,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.84% yesterday, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: that is the number every quote prices off into the open.",
-    "November retail sales print at 8:30: a hot number pushes the ten through 4.85 and trips the wire, so lock anything that pencils at 4.84% before the release.",
-    "Crude is up 1.84% overnight at $77.48 after yesterday's 1.3% S&P selloff, with the two-year at 4.67% and 2s10s at 17 bp: the long end is not handing us relief."
+    "The ten-year closed at 4.84% yesterday, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: every quote into the open prices off that number.",
+    "The long bond is up 4 bp pre-open at 5.28% with crude at $78.05, up 2.6%: the long end is leaning against us, so lock anything that pencils at 4.84% before the ten follows.",
+    "Two-year sits at 4.67% and 2s10s at 17 bp after yesterday's 1.3% S&P selloff: cost of capital is not easing into the bell, and the 4.85 wire is one tick away."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.84%, 34 basis points over our base, with retail sales at 8:30 and crude at $77.48."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens off a 4.84% close, 34 basis points over our base, with the thirty-year at 5.28% and crude at $78.05 pre-open."
 }
