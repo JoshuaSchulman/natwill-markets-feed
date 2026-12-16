@@ -1,18 +1,20 @@
 {
-  "GENERATED_AT": "2026-12-16T13:05:07-05:00",
+  "GENERATED_AT": "2026-12-16T14:05:05-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a",
     "11:00a",
     "12:00p",
-    "1:00p"
+    "1:00p",
+    "2:00p"
   ],
   "TAPE_NOTES": [
     "tens open 4.85%, up 1 bp, as S&P steadies +0.1%, NASDAQ +0.5% and crude hits $77.88",
     "tens back up to 4.87%, S&P gives back its gains to flat, crude holds +2.5% near $78",
     "tens drift to 4.88% as stocks rally, S&P +0.7% and NASDAQ +0.7%, crude holds ~$78",
-    "tens push to 4.91% and 30s 5.32% as crude stretches to +3.1%, S&P holds +0.6%"
+    "tens push to 4.91% and 30s 5.32% as crude stretches to +3.1%, S&P holds +0.6%",
+    "tens ease to 4.90% as stocks rip, S&P +1.2% and NASDAQ +1.5%, crude holds $78.50"
   ],
   "MARKS": [
     {
@@ -22,35 +24,37 @@
     }
   ],
   "UST10": {
-    "close": 4.907,
-    "display": "4.91%",
-    "chg_bp": 7,
+    "close": 4.899,
+    "display": "4.90%",
+    "chg_bp": 6,
     "tape": [
       4.85,
       4.87,
       4.88,
-      4.91
+      4.91,
+      4.90
     ],
-    "as_of": "Dec 16 12:50p print",
+    "as_of": "Dec 16 1:50p print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 6937.48,
+    "close": 6976.53,
     "prior_close": 6893.46,
     "tape": [
       6901.53,
       6895.71,
       6939.78,
-      6937.48
+      6937.48,
+      6976.53
     ],
-    "as_of": "Dec 16 1:05p print",
+    "as_of": "Dec 16 2:05p print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "6,937.48",
-      "chg": 0.64,
+      "val": "6,976.53",
+      "chg": 1.21,
       "unit": "%",
       "history": [
         7753.67,
@@ -140,13 +144,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 16 1:05p print",
+      "as_of": "Dec 16 2:05p print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "23,275.89",
-      "chg": 0.73,
+      "val": "23,461.06",
+      "chg": 1.53,
       "unit": "%",
       "history": [
         27044.52,
@@ -236,13 +240,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 16 1:05p print",
+      "as_of": "Dec 16 2:04p print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "47,829.99",
-      "chg": 0.24,
+      "val": "48,007.73",
+      "chg": 0.62,
       "unit": "%",
       "history": [
         51989.14,
@@ -332,13 +336,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 16 1:05p print",
+      "as_of": "Dec 16 2:04p print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 78.45,
-      "chg": 3.12,
+      "val": 78.50,
+      "chg": 3.18,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -435,7 +439,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 12:55p print",
+      "as_of": "Dec 16 1:54p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -509,13 +513,13 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, Dec 16 12:50p print unverified",
+      "as_of": "pending, source unreachable",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "4.91%",
-      "chg": 7,
+      "val": "4.90%",
+      "chg": 6,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -599,7 +603,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 16 12:50p print",
+      "as_of": "Dec 16 1:50p print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -637,8 +641,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.32",
-      "chg": 8,
+      "val": "5.30",
+      "chg": 5,
       "unit": " bp",
       "history": [
         5.31,
@@ -724,15 +728,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 16 12:48p print",
+      "as_of": "Dec 16 1:49p print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.67,
-    "ten": 4.907,
-    "thirty": 5.32,
-    "as_of": "Dec 16 12:50p print, 2-yr Dec 15 close, per treasury.gov"
+    "ten": 4.899,
+    "thirty": 5.30,
+    "as_of": "Dec 16 1:50p print, 2-yr Dec 15 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -837,9 +841,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is trading 4.91% this afternoon, up 7 bp on the day and 41 bp over our 4.50 base: the 4.85 tripwire stays crossed.",
-    "The thirty-year is at 5.32%, up 8 bp, with crude up 3.1% at $78.45: the long end is pricing against us, so lock anything that pencils today.",
-    "The S&P is up 0.6% at 6,937 and rates keep climbing with it: a stock rally does nothing for our cost of capital, price every quote off 4.91%."
+    "The ten-year is trading 4.90% this afternoon, up 6 bp on the day and 40 bp over our 4.50 base: the 4.85 tripwire stays crossed.",
+    "The thirty-year is at 5.30%, up 5 bp, with crude up 3.2% at $78.50: the long end is pricing against us, so lock anything that pencils today.",
+    "The S&P is up 1.2% at 6,977 and the ten-year barely gives: a stock rally does nothing for our cost of capital, price every quote off 4.90%."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 4.91% this afternoon, 41 basis points over our base, with the thirty-year at 5.32% and crude at $78.45."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 4.90% this afternoon, 40 basis points over our base, with the thirty-year at 5.30% and crude at $78.50."
 }
