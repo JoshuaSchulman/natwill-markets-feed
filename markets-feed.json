@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-16T16:06:01-05:00",
+  "GENERATED_AT": "2026-12-16T17:05:53-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -18,7 +18,7 @@
     "tens push to 4.91% and 30s 5.32% as crude stretches to +3.1%, S&P holds +0.6%",
     "tens ease to 4.90% as stocks rip, S&P +1.2% and NASDAQ +1.5%, crude holds $78.50",
     "tens ease to 4.89% as stocks extend, S&P +1.4% and NASDAQ +1.8%, crude $78.61",
-    "tens settle 4.90% per Treasury, up 6 bp, S&P closes +1.2%, crude $78.87"
+    "tens settle 4.90% per Treasury, up 6 bp, S&P closes +1.2%, crude $78.74"
   ],
   "MARKS": [
     {
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 78.87,
-      "chg": 3.67,
+      "val": 78.74,
+      "chg": 3.5,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 3:54p print",
+      "as_of": "Dec 16 4:54p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -851,8 +851,8 @@
   ],
   "CALL_LINES": [
     "The ten-year closed at 4.90% today, up 6 bp, 40 bp over our 4.50 base and 5 bp through the 4.85 tripwire: price every quote off that number.",
-    "Stocks ripped into the bell: S&P closed up 1.17% at 6,974, NASDAQ up 1.5%, Dow up 0.4%, while crude ran 3.7% to $78.87 and the thirty-year rose 6 bp to 5.30%.",
+    "Stocks ripped into the bell: S&P closed up 1.17% at 6,974, NASDAQ up 1.5%, Dow up 0.4%, while crude ran 3.5% to $78.74 and the thirty-year rose 6 bp to 5.30%.",
     "The two-year rose 4 bp to 4.71% and 2s10s steepened to 19 bp: the long end is doing the damage, so lock anything that pencils at a 4.90% ten."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90%, 40 basis points over our base, with the thirty-year at 5.30% and crude at $78.87."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90%, 40 basis points over our base, with the thirty-year at 5.30% and crude at $78.74."
 }
