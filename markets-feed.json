@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-16T07:05:03-05:00",
+  "GENERATED_AT": "2026-12-16T08:06:04-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 77.03,
-      "chg": 1.25,
+      "val": 77.48,
+      "chg": 1.84,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 6:54a print",
+      "as_of": "Dec 16 7:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -849,9 +849,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.84% yesterday, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: price every quote off that number until the open says otherwise.",
-    "November retail sales hit at 8:30 this morning: a hot print pushes the ten through 4.85 and trips the wire, so lock anything that pencils at 4.84% before the release.",
-    "Crude is up 1.25% overnight at $77.03 after yesterday's 1.3% S&P selloff, with the two-year at 4.67% and 2s10s at 17 bp: the long end is not giving us relief."
+    "The ten-year closed at 4.84% yesterday, 34 bp over our 4.50 base and 1 bp under the 4.85 tripwire: that is the number every quote prices off into the open.",
+    "November retail sales print at 8:30: a hot number pushes the ten through 4.85 and trips the wire, so lock anything that pencils at 4.84% before the release.",
+    "Crude is up 1.84% overnight at $77.48 after yesterday's 1.3% S&P selloff, with the two-year at 4.67% and 2s10s at 17 bp: the long end is not handing us relief."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.84%, 34 basis points over our base, with retail sales at 8:30 and crude at $77."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year opens the day at 4.84%, 34 basis points over our base, with retail sales at 8:30 and crude at $77.48."
 }
