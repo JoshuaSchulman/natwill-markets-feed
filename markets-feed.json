@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-17T08:05:45-05:00",
+  "GENERATED_AT": "2026-12-17T09:05:45-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.03,
-      "chg": 2.68,
+      "val": 80.27,
+      "chg": 2.99,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 7:54a print",
+      "as_of": "Dec 17 8:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 21.9,
-      "chg": -7.87,
+      "val": 22.24,
+      "chg": -6.44,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 17 7:49a print",
+      "as_of": "Dec 17 8:50a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -649,8 +649,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.30",
-      "chg": 6,
+      "val": "5.34",
+      "chg": 4,
       "unit": " bp",
       "history": [
         5.31,
@@ -736,8 +736,8 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 16 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 17 8:50a print",
+      "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
@@ -844,20 +844,15 @@
   ],
   "EVENTS": [
     {
-      "label": "November retail sales",
-      "at": "2026-12-16T08:30:00-05:00",
-      "tier1": false
-    },
-    {
       "label": "Weekly jobless claims",
       "at": "2026-12-17T08:30:00-05:00",
       "tier1": false
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.90% yesterday, 40 bp over our 4.50 base and through the 4.85 tripwire: every quote today prices off 4.90 until the tape says otherwise.",
-    "Crude is up 2.7% this morning to $80.03 and the thirty-year sits at 5.30%: inflation pressure keeps feeding the long end, so the cost of capital is not coming down before the open.",
-    "VIX has eased to 21.90 from yesterday and jobless claims hit at 8:30 a.m.: anything that pencils at a 4.90% ten gets locked, nothing waits on a rally in rates."
+    "The ten-year closed at 4.90% yesterday, 40 bp over our 4.50 base and through the 4.85 tripwire, and it is indicated near 4.95% before the open: every quote today prices off at least 4.90.",
+    "Crude is up 3.0% this morning to $80.27 and the thirty-year has pushed to 5.34%: inflation pressure keeps feeding the long end, so the cost of capital is moving against us into the open.",
+    "VIX sits at 22.24, still above the 20 tripwire, with jobless claims out at 8:30 a.m.: anything that pencils at a 4.90% ten gets locked today, nothing waits on a rally in rates."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90% yesterday, 40 basis points over our base, with crude at $80.03 this morning and the thirty-year at 5.30%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90% yesterday, 40 basis points over our base, with crude at $80.27 this morning and the thirty-year at 5.34%."
 }
