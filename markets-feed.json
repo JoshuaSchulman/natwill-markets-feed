@@ -1,16 +1,18 @@
 {
-  "GENERATED_AT": "2026-12-17T12:05:04-05:00",
+  "GENERATED_AT": "2026-12-17T13:05:02-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a",
     "11:00a",
-    "12:00p"
+    "12:00p",
+    "1:00p"
   ],
   "TAPE_NOTES": [
     "tens open 4.97%, up 7 bp, 30s 5.37% as crude holds +3.2% near $80.43",
     "tens hold 4.97%, up 7 bp, as crude adds 3.4% to $80.58 and the Dow gains 1.6%",
-    "tens back up to 4.98%, up 8 bp, as crude stretches to $81.09, up 4%"
+    "tens back up to 4.98%, up 8 bp, as crude stretches to $81.09, up 4%",
+    "tens hold 4.98%, up 8 bp, as chips lift the S&P 3% and Nasdaq 3.9%; crude $80.67"
   ],
   "MARKS": [
     {
@@ -20,33 +22,35 @@
     }
   ],
   "UST10": {
-    "close": 4.979,
+    "close": 4.977,
     "display": "4.98%",
     "chg_bp": 8,
     "tape": [
       4.97,
       4.97,
+      4.98,
       4.98
     ],
-    "as_of": "Dec 17 11:50a print",
+    "as_of": "Dec 17 12:49p print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 6974.08,
+    "close": 7181.76,
     "prior_close": 6974.08,
     "tape": [
       6974.08,
       6974.08,
-      6974.08
+      6974.08,
+      7181.76
     ],
-    "as_of": "Dec 16 close, unverified",
+    "as_of": "Dec 17 1:04p print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "6,974.08",
-      "chg": 1.17,
+      "val": "7,181.76",
+      "chg": 2.98,
       "unit": "%",
       "history": [
         7753.67,
@@ -136,13 +140,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 16 close, unverified",
+      "as_of": "Dec 17 1:04p print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "23,448.50",
-      "chg": 1.48,
+      "val": "24,362.15",
+      "chg": 3.9,
       "unit": "%",
       "history": [
         27044.52,
@@ -232,13 +236,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 16 close, unverified",
+      "as_of": "Dec 17 1:04p print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "48,862.38",
-      "chg": 1.97,
+      "val": "48,911.40",
+      "chg": 2.08,
       "unit": "%",
       "history": [
         51989.14,
@@ -328,13 +332,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 17 12:05p print",
+      "as_of": "Dec 17 1:04p print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 81.09,
-      "chg": 4.04,
+      "val": 80.67,
+      "chg": 3.5,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -431,7 +435,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 11:55a print",
+      "as_of": "Dec 17 12:54p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -595,7 +599,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 17 11:50a print",
+      "as_of": "Dec 17 12:49p print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -720,15 +724,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 17 11:50a print",
+      "as_of": "Dec 17 12:48p print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.71,
-    "ten": 4.979,
-    "thirty": 5.367,
-    "as_of": "Dec 17 11:50a print, 2-yr Dec 16 close, per treasury.gov"
+    "ten": 4.977,
+    "thirty": 5.37,
+    "as_of": "Dec 17 12:49p print, 2-yr Dec 16 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -834,9 +838,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is at 4.98% at midday, up 8 bp on the day, 48 bp over our 4.50 base and through the 4.85 tripwire: price every quote today off a ten near 5%.",
-    "Crude is up 4% to $81.09 and the thirty-year is at 5.37%: the long end is carrying the inflation risk and the cost of capital is not easing.",
-    "Treat 4.98% as the working base for anything we quote today, and if a deal pencils at this level, lock it."
+    "The ten-year is at 4.98% early afternoon, up 8 bp on the day, 48 bp over our 4.50 base and through the 4.85 tripwire: price every quote today off a ten near 5%.",
+    "Equities ripped, the S&P up 3% and the Nasdaq up 3.9% on chips, and the ten did not move: the stock rally is not lowering our cost of capital.",
+    "Crude is at $80.67 and the thirty-year at 5.37%: treat 4.98% as the working base today, and if a deal pencils here, lock it."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.98% at noon, 48 basis points over our base, with crude at $81.09 and the thirty-year at 5.37%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.98% at 1 p.m., 48 basis points over our base, with crude at $80.67 and the thirty-year at 5.37%."
 }
