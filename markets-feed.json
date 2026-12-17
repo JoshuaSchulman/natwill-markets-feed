@@ -1,14 +1,16 @@
 {
-  "GENERATED_AT": "2026-12-17T11:06:10-05:00",
+  "GENERATED_AT": "2026-12-17T12:05:04-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a",
-    "11:00a"
+    "11:00a",
+    "12:00p"
   ],
   "TAPE_NOTES": [
     "tens open 4.97%, up 7 bp, 30s 5.37% as crude holds +3.2% near $80.43",
-    "tens hold 4.97%, up 7 bp, as crude adds 3.4% to $80.58 and the Dow gains 1.6%"
+    "tens hold 4.97%, up 7 bp, as crude adds 3.4% to $80.58 and the Dow gains 1.6%",
+    "tens back up to 4.98%, up 8 bp, as crude stretches to $81.09, up 4%"
   ],
   "MARKS": [
     {
@@ -18,20 +20,22 @@
     }
   ],
   "UST10": {
-    "close": 4.967,
-    "display": "4.97%",
-    "chg_bp": 7,
+    "close": 4.979,
+    "display": "4.98%",
+    "chg_bp": 8,
     "tape": [
       4.97,
-      4.97
+      4.97,
+      4.98
     ],
-    "as_of": "Dec 17 10:49a print",
+    "as_of": "Dec 17 11:50a print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
     "close": 6974.08,
     "prior_close": 6974.08,
     "tape": [
+      6974.08,
       6974.08,
       6974.08
     ],
@@ -233,8 +237,8 @@
     },
     {
       "sym": "DOW",
-      "val": "48,674.24",
-      "chg": 1.58,
+      "val": "48,862.38",
+      "chg": 1.97,
       "unit": "%",
       "history": [
         51989.14,
@@ -324,13 +328,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 17 11:04a print",
+      "as_of": "Dec 17 12:05p print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 80.58,
-      "chg": 3.39,
+      "val": 81.09,
+      "chg": 4.04,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -427,7 +431,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 10:54a print",
+      "as_of": "Dec 17 11:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -501,13 +505,13 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, source unreachable",
+      "as_of": "pending, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "4.97%",
-      "chg": 7,
+      "val": "4.98%",
+      "chg": 8,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -591,7 +595,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 17 10:49a print",
+      "as_of": "Dec 17 11:50a print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -629,8 +633,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.36",
-      "chg": 6,
+      "val": "5.37",
+      "chg": 7,
       "unit": " bp",
       "history": [
         5.31,
@@ -716,15 +720,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 17 10:49a print",
+      "as_of": "Dec 17 11:50a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.71,
-    "ten": 4.967,
-    "thirty": 5.36,
-    "as_of": "Dec 17 10:49a print, 2-yr Dec 16 close, per treasury.gov"
+    "ten": 4.979,
+    "thirty": 5.367,
+    "as_of": "Dec 17 11:50a print, 2-yr Dec 16 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -830,9 +834,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is holding 4.97%, up 7 bp on the day, 47 bp over our 4.50 base and through the 4.85 tripwire: price every quote today off a ten near 5%.",
-    "Crude is up 3.4% to $80.58 and the thirty-year sits at 5.36%: the long end is carrying the inflation risk and the cost of capital is not easing.",
-    "A firmer equity tape does not lower our rate: treat 4.97% as the working base, and if a deal pencils here, lock it."
+    "The ten-year is at 4.98% at midday, up 8 bp on the day, 48 bp over our 4.50 base and through the 4.85 tripwire: price every quote today off a ten near 5%.",
+    "Crude is up 4% to $81.09 and the thirty-year is at 5.37%: the long end is carrying the inflation risk and the cost of capital is not easing.",
+    "Treat 4.98% as the working base for anything we quote today, and if a deal pencils at this level, lock it."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.97% late morning, 47 basis points over our base, with crude at $80.58 and the thirty-year at 5.36%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.98% at noon, 48 basis points over our base, with crude at $81.09 and the thirty-year at 5.37%."
 }
