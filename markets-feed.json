@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-16T17:05:53-05:00",
+  "GENERATED_AT": "2026-12-17T06:05:03-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 78.74,
-      "chg": 3.5,
+      "val": 79.26,
+      "chg": 1.69,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 16 4:54p print",
+      "as_of": "Dec 17 5:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 16 close pending, unverified",
+      "as_of": "Dec 17 pre-open, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -847,12 +847,17 @@
       "label": "November retail sales",
       "at": "2026-12-16T08:30:00-05:00",
       "tier1": false
+    },
+    {
+      "label": "Weekly jobless claims",
+      "at": "2026-12-17T08:30:00-05:00",
+      "tier1": false
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.90% today, up 6 bp, 40 bp over our 4.50 base and 5 bp through the 4.85 tripwire: price every quote off that number.",
-    "Stocks ripped into the bell: S&P closed up 1.17% at 6,974, NASDAQ up 1.5%, Dow up 0.4%, while crude ran 3.5% to $78.74 and the thirty-year rose 6 bp to 5.30%.",
-    "The two-year rose 4 bp to 4.71% and 2s10s steepened to 19 bp: the long end is doing the damage, so lock anything that pencils at a 4.90% ten."
+    "The ten-year closed at 4.90% yesterday, 40 bp over our 4.50 base and through the 4.85 tripwire: we open today pricing every quote off 4.90.",
+    "Crude is up 1.7% overnight to $79.26 and the thirty-year sits at 5.30%: inflation pressure is still feeding the long end, so the cost of capital is not coming down this morning.",
+    "Jobless claims hit at 8:30 a.m. with the S&P at 6,974 after a 1.2% rally: anything that pencils at a 4.90% ten gets locked, nothing waits on a rally in rates."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90%, 40 basis points over our base, with the thirty-year at 5.30% and crude at $78.74."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.90% yesterday, 40 basis points over our base, with crude at $79.26 overnight and the thirty-year at 5.30%."
 }
