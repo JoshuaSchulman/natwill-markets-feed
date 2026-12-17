@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-17T16:06:32-05:00",
+  "GENERATED_AT": "2026-12-17T17:05:53-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.66,
-      "chg": 3.49,
+      "val": 80.61,
+      "chg": 3.43,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 3:55p print",
+      "as_of": "Dec 17 4:53p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -853,7 +853,7 @@
   "CALL_LINES": [
     "The ten-year closed at 4.99% today per Treasury, up 9 bp, 49 bp over our 4.50 base and through the 4.85 tripwire: price tomorrow's quotes off a 5% ten.",
     "The two-year jumped 10 bp to 4.81% and 2s10s flattened to 18 bp: the front end is repricing the Fed, and short money got more expensive today, not less.",
-    "The S&P closed up 3.2% at 7,196.60 and crude held $80.66, yet long rates rose: the equity rally is not lowering our cost of capital, so lock any deal that pencils here."
+    "The S&P closed up 3.2% at 7,196.60 and crude held $80.61, yet long rates rose: the equity rally is not lowering our cost of capital, so lock any deal that pencils here."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38%."
 }
