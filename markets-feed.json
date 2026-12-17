@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-17T15:05:07-05:00",
+  "GENERATED_AT": "2026-12-17T16:06:32-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -8,7 +8,8 @@
     "12:00p",
     "1:00p",
     "2:00p",
-    "3:00p"
+    "3:00p",
+    "4:00p"
   ],
   "TAPE_NOTES": [
     "tens open 4.97%, up 7 bp, 30s 5.37% as crude holds +3.2% near $80.43",
@@ -16,7 +17,8 @@
     "tens back up to 4.98%, up 8 bp, as crude stretches to $81.09, up 4%",
     "tens hold 4.98%, up 8 bp, as chips lift the S&P 3% and Nasdaq 3.9%; crude $80.67",
     "tens hold 4.98%, up 8 bp, as the S&P cools to +2.8% and crude sits at $80.69",
-    "tens ease to 4.97%, up 8 bp, as the S&P stretches to +3.1% and Nasdaq +4.1%; crude $80.66"
+    "tens ease to 4.97%, up 8 bp, as the S&P stretches to +3.1% and Nasdaq +4.1%; crude $80.66",
+    "tens close 4.99%, up 9 bp, 2s up 10 bp to 4.81% as the S&P ends +3.2%"
   ],
   "MARKS": [
     {
@@ -26,22 +28,23 @@
     }
   ],
   "UST10": {
-    "close": 4.975,
-    "display": "4.97%",
-    "chg_bp": 8,
+    "close": 4.99,
+    "display": "4.99%",
+    "chg_bp": 9,
     "tape": [
       4.97,
       4.97,
       4.98,
       4.98,
       4.98,
-      4.97
+      4.97,
+      4.99
     ],
-    "as_of": "Dec 17 2:49p print",
-    "url": "https://finance.yahoo.com/quote/%5ETNX/"
+    "as_of": "Dec 17 close, per treasury.gov",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   "SPX": {
-    "close": 7191.49,
+    "close": 7196.6,
     "prior_close": 6974.08,
     "tape": [
       6974.08,
@@ -49,16 +52,17 @@
       6974.08,
       7181.76,
       7172.31,
-      7191.49
+      7191.49,
+      7196.6
     ],
-    "as_of": "Dec 17 3:04p print",
+    "as_of": "Dec 17 close",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,191.49",
-      "chg": 3.12,
+      "val": "7,196.60",
+      "chg": 3.19,
       "unit": "%",
       "history": [
         7753.67,
@@ -148,13 +152,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 17 3:04p print",
+      "as_of": "Dec 17 close",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,414.42",
-      "chg": 4.12,
+      "val": "24,420.18",
+      "chg": 4.14,
       "unit": "%",
       "history": [
         27044.52,
@@ -244,13 +248,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 17 3:04p print",
+      "as_of": "Dec 17 close",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "48,938.82",
-      "chg": 2.13,
+      "val": "48,973.79",
+      "chg": 2.21,
       "unit": "%",
       "history": [
         51989.14,
@@ -340,7 +344,7 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 17 3:04p print",
+      "as_of": "Dec 17 close",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
@@ -443,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 2:55p print",
+      "as_of": "Dec 17 3:55p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -522,8 +526,8 @@
     },
     {
       "sym": "10-YR",
-      "val": "4.97%",
-      "chg": 8,
+      "val": "4.99%",
+      "chg": 9,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -607,13 +611,13 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 17 2:49p print",
-      "url": "https://finance.yahoo.com/quote/%5ETNX/"
+      "as_of": "Dec 17 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "2-YR",
-      "val": "4.71%",
-      "chg": 4,
+      "val": "4.81%",
+      "chg": 10,
       "unit": " bp",
       "history": [
         4.67,
@@ -640,13 +644,13 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 16 close, per treasury.gov",
+      "as_of": "Dec 17 close, per treasury.gov",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "30-YR",
-      "val": "5.37",
-      "chg": 7,
+      "val": "5.38",
+      "chg": 8,
       "unit": " bp",
       "history": [
         5.31,
@@ -732,15 +736,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 17 2:50p print",
-      "url": "https://finance.yahoo.com/quote/%5ETYX/"
+      "as_of": "Dec 17 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
   "CURVE": {
-    "two": 4.71,
-    "ten": 4.975,
-    "thirty": 5.367,
-    "as_of": "Dec 17 2:49p print, 2-yr Dec 16 close, per treasury.gov"
+    "two": 4.81,
+    "ten": 4.99,
+    "thirty": 5.38,
+    "as_of": "Dec 17 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -779,9 +783,10 @@
       10,
       14,
       17,
-      19
+      19,
+      18
     ],
-    "as_of": "accrues daily from Sep 1, last Dec 16"
+    "as_of": "accrues daily from Sep 1, last Dec 17"
   },
   "ODDS": {
     "polymarket": {
@@ -846,9 +851,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is at 4.97% at 3 p.m., up 8 bp on the day, 47 bp over our 4.50 base and through the 4.85 tripwire: price every quote today off a ten near 5%.",
-    "Equities are pressing higher into the last hour, the S&P up 3.1% and the Nasdaq up 4.1%, and the ten has not budged: the stock rally is not lowering our cost of capital.",
-    "Crude is at $80.66 and the thirty-year at 5.37%: carry 4.97% as the working base into the close, and if a deal pencils here, lock it."
+    "The ten-year closed at 4.99% today per Treasury, up 9 bp, 49 bp over our 4.50 base and through the 4.85 tripwire: price tomorrow's quotes off a 5% ten.",
+    "The two-year jumped 10 bp to 4.81% and 2s10s flattened to 18 bp: the front end is repricing the Fed, and short money got more expensive today, not less.",
+    "The S&P closed up 3.2% at 7,196.60 and crude held $80.66, yet long rates rose: the equity rally is not lowering our cost of capital, so lock any deal that pencils here."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is at 4.97% at 3 p.m., 47 basis points over our base, with crude at $80.66 and the thirty-year at 5.37%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38%."
 }
