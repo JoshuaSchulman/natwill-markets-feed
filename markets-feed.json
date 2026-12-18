@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-18T06:06:14-05:00",
+  "GENERATED_AT": "2026-12-18T07:05:49-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.14,
-      "chg": -0.95,
+      "val": 80.18,
+      "chg": -0.9,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 18 5:54a print",
+      "as_of": "Dec 18 6:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -861,9 +861,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year sits at 4.99% off yesterday's Treasury close, 49 bp over our 4.50 base and through the 4.85 tripwire: quote today's deals off a 5% ten.",
-    "Crude is off 0.95% overnight at $80.14, but that is not the long end: tens and the two-year at 4.81% set our cost of capital, and both closed higher yesterday.",
-    "PCE and third-quarter GDP land Wednesday at 8:30a: anything that pencils at a 5% ten gets locked before that print, not after."
+    "The ten-year closed at 4.99% per Treasury yesterday, 49 bp over our 4.50 base and through the 4.85 tripwire: price today off a 5% ten.",
+    "Crude is off 0.9% before the bell at $80.18, but the long end sets our cost of capital, and tens and the two-year at 4.81% both closed higher Thursday.",
+    "PCE and third-quarter GDP land Wednesday at 8:30a: anything that pencils at a 5% ten gets locked ahead of that print."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38% into Friday's open."
 }
