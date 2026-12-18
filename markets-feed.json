@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-18T08:05:08-05:00",
+  "GENERATED_AT": "2026-12-18T09:05:03-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.33,
-      "chg": -0.72,
+      "val": 80.76,
+      "chg": -0.19,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 18 7:55a print",
+      "as_of": "Dec 18 8:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": null,
-      "chg": null,
+      "val": 20.71,
+      "chg": 1.62,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "pending, unverified",
+      "as_of": "Dec 18 8:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -650,7 +650,7 @@
     {
       "sym": "30-YR",
       "val": "5.38",
-      "chg": 8,
+      "chg": 0,
       "unit": " bp",
       "history": [
         5.31,
@@ -736,7 +736,7 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 17 close, per treasury.gov",
+      "as_of": "Dec 18 8:49a print",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
@@ -861,9 +861,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.99% per Treasury yesterday, 49 bp over our 4.50 base and through the 4.85 tripwire: price today off a 5% ten.",
-    "Crude is off 0.72% before the bell at $80.33, but the long end sets our cost of capital, and tens and the two-year at 4.81% both closed higher Thursday.",
+    "The ten-year is indicated at 4.98% before the bell, 48 bp over our 4.50 base and still through the 4.85 tripwire: price today off a 5% ten.",
+    "VIX is at 20.71 pre-open and over the 20 tripwire, with crude at $80.76, so expect the long end, not equities, to set our cost of capital into the weekend.",
     "PCE and third-quarter GDP land Wednesday at 8:30a: anything that pencils at a 5% ten gets locked ahead of that print."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38% into Friday's open."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury and trades 4.98% pre-open, 48 basis points over our base, with the thirty-year at 5.38% and VIX over 20 into Friday's open."
 }
