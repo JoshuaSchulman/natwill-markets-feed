@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-17T17:05:53-05:00",
+  "GENERATED_AT": "2026-12-18T06:06:14-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.61,
-      "chg": 3.43,
+      "val": 80.14,
+      "chg": -0.95,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 17 4:53p print",
+      "as_of": "Dec 18 5:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -848,12 +848,22 @@
       "label": "Weekly jobless claims",
       "at": "2026-12-17T08:30:00-05:00",
       "tier1": false
+    },
+    {
+      "label": "Q3 GDP, third estimate",
+      "at": "2026-12-23T08:30:00-05:00",
+      "tier1": false
+    },
+    {
+      "label": "November PCE",
+      "at": "2026-12-23T08:30:00-05:00",
+      "tier1": true
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 4.99% today per Treasury, up 9 bp, 49 bp over our 4.50 base and through the 4.85 tripwire: price tomorrow's quotes off a 5% ten.",
-    "The two-year jumped 10 bp to 4.81% and 2s10s flattened to 18 bp: the front end is repricing the Fed, and short money got more expensive today, not less.",
-    "The S&P closed up 3.2% at 7,196.60 and crude held $80.61, yet long rates rose: the equity rally is not lowering our cost of capital, so lock any deal that pencils here."
+    "The ten-year sits at 4.99% off yesterday's Treasury close, 49 bp over our 4.50 base and through the 4.85 tripwire: quote today's deals off a 5% ten.",
+    "Crude is off 0.95% overnight at $80.14, but that is not the long end: tens and the two-year at 4.81% set our cost of capital, and both closed higher yesterday.",
+    "PCE and third-quarter GDP land Wednesday at 8:30a: anything that pencils at a 5% ten gets locked before that print, not after."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury, 49 basis points over our base, with the two-year at 4.81% and the thirty-year at 5.38% into Friday's open."
 }
