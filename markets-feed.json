@@ -1,24 +1,12 @@
 {
-  "GENERATED_AT": "2026-12-18T09:05:03-05:00",
+  "GENERATED_AT": "2026-12-18T10:06:20-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a",
-    "11:00a",
-    "12:00p",
-    "1:00p",
-    "2:00p",
-    "3:00p",
-    "4:00p"
+    "10:00a"
   ],
   "TAPE_NOTES": [
-    "tens open 4.97%, up 7 bp, 30s 5.37% as crude holds +3.2% near $80.43",
-    "tens hold 4.97%, up 7 bp, as crude adds 3.4% to $80.58 and the Dow gains 1.6%",
-    "tens back up to 4.98%, up 8 bp, as crude stretches to $81.09, up 4%",
-    "tens hold 4.98%, up 8 bp, as chips lift the S&P 3% and Nasdaq 3.9%; crude $80.67",
-    "tens hold 4.98%, up 8 bp, as the S&P cools to +2.8% and crude sits at $80.69",
-    "tens ease to 4.97%, up 8 bp, as the S&P stretches to +3.1% and Nasdaq +4.1%; crude $80.66",
-    "tens close 4.99%, up 9 bp, 2s up 10 bp to 4.81% as the S&P ends +3.2%"
+    "tens open 4.99%, flat to Treasury close, as the S&P adds 0.3% and crude holds $80.86"
   ],
   "MARKS": [
     {
@@ -28,41 +16,29 @@
     }
   ],
   "UST10": {
-    "close": 4.99,
+    "close": 4.989,
     "display": "4.99%",
-    "chg_bp": 9,
+    "chg_bp": 0,
     "tape": [
-      4.97,
-      4.97,
-      4.98,
-      4.98,
-      4.98,
-      4.97,
       4.99
     ],
-    "as_of": "Dec 17 close, per treasury.gov",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    "as_of": "Dec 18 9:50a print",
+    "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7196.6,
-    "prior_close": 6974.08,
+    "close": 7215.59,
+    "prior_close": 7196.6,
     "tape": [
-      6974.08,
-      6974.08,
-      6974.08,
-      7181.76,
-      7172.31,
-      7191.49,
-      7196.6
+      7215.59
     ],
-    "as_of": "Dec 17 close",
+    "as_of": "Dec 18 10:05a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,196.60",
-      "chg": 3.19,
+      "val": "7,215.59",
+      "chg": 0.26,
       "unit": "%",
       "history": [
         7753.67,
@@ -152,13 +128,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 17 close",
+      "as_of": "Dec 18 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,420.18",
-      "chg": 4.14,
+      "val": "24,438.87",
+      "chg": 0.08,
       "unit": "%",
       "history": [
         27044.52,
@@ -248,13 +224,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 17 close",
+      "as_of": "Dec 18 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "48,973.79",
-      "chg": 2.21,
+      "val": "49,242.01",
+      "chg": 0.55,
       "unit": "%",
       "history": [
         51989.14,
@@ -344,13 +320,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 17 close",
+      "as_of": "Dec 18 10:05a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 80.76,
-      "chg": -0.19,
+      "val": 80.86,
+      "chg": -0.06,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +423,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 18 8:55a print",
+      "as_of": "Dec 18 9:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,13 +497,13 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 18 8:49a print",
+      "as_of": "Dec 18 8:49a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
       "val": "4.99%",
-      "chg": 9,
+      "chg": 0,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -611,8 +587,8 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 17 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 18 9:50a print",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
       "sym": "2-YR",
@@ -736,15 +712,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 18 8:49a print",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 18 9:50a print",
+      "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.81,
-    "ten": 4.99,
+    "ten": 4.989,
     "thirty": 5.38,
-    "as_of": "Dec 17 close, per treasury.gov"
+    "as_of": "Dec 18 9:50a print, 2-yr Dec 17 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -845,11 +821,6 @@
   ],
   "EVENTS": [
     {
-      "label": "Weekly jobless claims",
-      "at": "2026-12-17T08:30:00-05:00",
-      "tier1": false
-    },
-    {
       "label": "Q3 GDP, third estimate",
       "at": "2026-12-23T08:30:00-05:00",
       "tier1": false
@@ -861,9 +832,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is indicated at 4.98% before the bell, 48 bp over our 4.50 base and still through the 4.85 tripwire: price today off a 5% ten.",
-    "VIX is at 20.71 pre-open and over the 20 tripwire, with crude at $80.76, so expect the long end, not equities, to set our cost of capital into the weekend.",
+    "The ten-year opened at 4.99%, flat to Thursday's Treasury close and 49 bp over our 4.50 base: price today off a 5% ten.",
+    "The S&P extends Thursday's rally, up 0.3% at 7,215.59 with crude steady at $80.86, so the long end, not equities, still sets our cost of capital.",
     "PCE and third-quarter GDP land Wednesday at 8:30a: anything that pencils at a 5% ten gets locked ahead of that print."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 4.99% per Treasury and trades 4.98% pre-open, 48 basis points over our base, with the thirty-year at 5.38% and VIX over 20 into Friday's open."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 4.99% after the open, 49 basis points over our base and through the 4.85 tripwire, with the thirty-year at 5.38% into the weekend."
 }
