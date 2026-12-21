@@ -1,12 +1,14 @@
 {
-  "GENERATED_AT": "2026-12-21T10:05:03-05:00",
+  "GENERATED_AT": "2026-12-21T11:06:23-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a"
+    "10:00a",
+    "11:00a"
   ],
   "TAPE_NOTES": [
-    "tens open 5.02%, up 4 bp on Treasury close, as S&P adds 0.3% and crude firms to $81.56"
+    "tens open 5.02%, up 4 bp on Treasury close, as S&P adds 0.3% and crude firms to $81.56",
+    "S&P extends to +0.8% near 7,358 as tens hold 5.02% and crude eases to $81.36"
   ],
   "MARKS": [
     {
@@ -16,29 +18,31 @@
     }
   ],
   "UST10": {
-    "close": 5.016,
+    "close": 5.02,
     "display": "5.02%",
     "chg_bp": 4,
     "tape": [
+      5.02,
       5.02
     ],
-    "as_of": "Dec 21 9:50a print",
+    "as_of": "Dec 21 10:49a print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7325.1,
+    "close": 7358.49,
     "prior_close": 7301.33,
     "tape": [
-      7325.1
+      7325.1,
+      7358.49
     ],
-    "as_of": "Dec 21 10:05a print",
+    "as_of": "Dec 21 11:04a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,325.10",
-      "chg": 0.33,
+      "val": "7,358.49",
+      "chg": 0.78,
       "unit": "%",
       "history": [
         7753.67,
@@ -128,13 +132,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 21 10:05a print",
+      "as_of": "Dec 21 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,916.67",
-      "chg": 0.11,
+      "val": "25,034.90",
+      "chg": 0.59,
       "unit": "%",
       "history": [
         27044.52,
@@ -224,13 +228,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 21 10:05a print",
+      "as_of": "Dec 21 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "49,696.85",
-      "chg": 0.25,
+      "val": "49,902.30",
+      "chg": 0.66,
       "unit": "%",
       "history": [
         51989.14,
@@ -320,13 +324,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 21 10:05a print",
+      "as_of": "Dec 21 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 81.56,
-      "chg": 1.08,
+      "val": 81.36,
+      "chg": 0.83,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -423,7 +427,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 21 9:55a print",
+      "as_of": "Dec 21 10:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -497,7 +501,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 21 9:50a print",
+      "as_of": "Dec 21 9:50a print, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -587,7 +591,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 21 9:50a print",
+      "as_of": "Dec 21 10:49a print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -626,7 +630,7 @@
     {
       "sym": "30-YR",
       "val": "5.41",
-      "chg": 3,
+      "chg": 4,
       "unit": " bp",
       "history": [
         5.31,
@@ -712,15 +716,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 21 9:50a print",
+      "as_of": "Dec 21 10:48a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.81,
-    "ten": 5.016,
-    "thirty": 5.405,
-    "as_of": "Dec 21 9:50a print, 2-yr Dec 18 close, per treasury.gov"
+    "ten": 5.02,
+    "thirty": 5.412,
+    "as_of": "Dec 21 10:49a print, 2-yr Dec 18 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -833,9 +837,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year opened the week at 5.02%, 4 bp over Friday's 4.98% Treasury close and 52 bp over our 4.50 base: quote every deal off a 5% ten.",
-    "Equities shrug it off, S&P up 0.3% at 7,325 with VIX at 17.62, so the pressure sits in rates, not risk: PCE and GDP at 8:30a Wednesday set the path into the holiday.",
+    "The ten-year holds 5.02% into late morning, 4 bp over Friday's 4.98% Treasury close and 52 bp over our 4.50 base: quote every deal off a 5% ten.",
+    "Equities keep bidding, S&P up 0.8% at 7,358 with crude easing to $81.36, so the pressure sits in rates, not risk: PCE and GDP at 8:30a Wednesday set the path into the holiday.",
     "Thirty-year at 5.41% and the ten-year 32 bp through our 20 bp lock trigger: lock anything that pencils at a 5% ten before Wednesday's print."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 5.02% after the open, up 4 bp on Friday's Treasury close, with the two-year at 4.81%, the thirty-year at 5.41%, crude at $81.56, and PCE due Wednesday."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 5.02% late morning, up 4 bp on Friday's Treasury close, with the two-year at 4.81%, the thirty-year at 5.41%, crude at $81.36, and PCE due Wednesday."
 }
