@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-21T07:06:04-05:00",
+  "GENERATED_AT": "2026-12-21T08:06:05-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.81,
-      "chg": 0.15,
+      "val": 81.22,
+      "chg": 0.66,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 21 6:55a print",
+      "as_of": "Dec 21 7:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -858,8 +858,8 @@
   ],
   "CALL_LINES": [
     "The ten-year opens the week at Friday's 4.98% Treasury close, 48 bp over our 4.50 base and through the 4.85 tripwire: price every quote this week off a 5% ten.",
-    "Crude is quiet overnight at $80.81, so oil is not the swing factor: PCE and GDP at 8:30a Wednesday set the rate path into the holiday.",
+    "Crude firms to $81.22 overnight, up 0.7%, but oil is not the swing factor: PCE and GDP at 8:30a Wednesday set the rate path into the holiday.",
     "Two-year at 4.81% and 2s10s at 17 bp give the long end no curve relief: lock anything that pencils at a 5% ten before Wednesday's print."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 4.98% off Friday's Treasury close, 48 basis points over our base, with the two-year at 4.81%, the thirty-year at 5.37%, crude at $80.81, and PCE due Wednesday."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 4.98% off Friday's Treasury close, 48 basis points over our base, with the two-year at 4.81%, the thirty-year at 5.37%, crude at $81.22, and PCE due Wednesday."
 }
