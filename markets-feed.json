@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-21T17:05:33-05:00",
+  "GENERATED_AT": "2026-12-22T06:05:54-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 81.78,
-      "chg": 1.35,
+      "val": 82.75,
+      "chg": 1.32,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 21 4:54p print",
+      "as_of": "Dec 22 5:55a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 17.0,
-      "chg": -2.24,
+      "val": 17.71,
+      "chg": 4.18,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 21 close",
+      "as_of": "Dec 22 5:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -858,9 +858,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed at 5.02% today, up 4 bp on the day and 52 bp over our 4.50 base: quote every deal off a 5% ten.",
-    "The two-year led at 4.86%, up 5 bp, and 2s10s closed at 16 bp: short money gives no discount to the ten-year, so floating is not an escape.",
-    "Equities closed firm, S&P up 0.7% at 7,349 with crude near $81.78, and the thirty-year sits at 5.41%: lock anything that pencils before PCE and GDP at 8:30a Wednesday."
+    "The ten-year enters Tuesday at Monday's 5.02% Treasury close, 52 bp over our 4.50 base and through the 4.85 tripwire: quote every deal off a 5% ten.",
+    "Crude firms to $82.75 overnight, up 1.3%, and VIX lifts to 17.71 from 17.00: neither is at a tripwire, and neither helps the rate.",
+    "Two-year at 4.86% and 2s10s at 16 bp leave no discount in floating: lock anything that pencils today, before PCE and GDP at 8:30a Wednesday."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed at 5.02%, up 4 bp per Treasury, with the two-year at 4.86%, the thirty-year at 5.41%, crude at $81.78, and PCE due Wednesday."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 5.02% off Monday's Treasury close, 52 basis points over our base, with the two-year at 4.86%, the thirty-year at 5.41%, crude at $82.75, and PCE due Wednesday."
 }
