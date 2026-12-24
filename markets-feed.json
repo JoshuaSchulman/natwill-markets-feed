@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-24T15:06:02-05:00",
+  "GENERATED_AT": "2026-12-24T16:05:51-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -16,7 +16,7 @@
     "tens tick back to 5.03%, flat on the day, as S&P firms to +0.8% and VIX dips under 15",
     "tens pinned at 5.03% as S&P ends the half day +0.7%, VIX holds 14.98, crude $80.70",
     "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93",
-    "Treasury marks the ten-year at 5.04%, up a bp on the day, two-year slips to 4.85%"
+    "tens go out at 5.04%, up a bp, two-year at 4.85%, curve at 19 bp, S&P +0.7%"
   ],
   "MARKS": [
     {
@@ -783,9 +783,10 @@
       18,
       17,
       16,
-      17
+      17,
+      19
     ],
-    "as_of": "accrues daily from Sep 1, last Dec 22"
+    "as_of": "accrues daily from Sep 1, last Dec 24"
   },
   "ODDS": {
     "polymarket": {
@@ -797,8 +798,8 @@
     },
     "fedwatch": {
       "value": 85,
-      "as_of": "Dec 23, January hike, per CME FedWatch",
-      "url": "https://finance.yahoo.com/economy/policy/articles/feds-preferred-core-inflation-metric-192015343.html"
+      "as_of": "Dec 24, January hike, per CME FedWatch",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
     },
     "mode": "hybrid"
   },
@@ -882,7 +883,7 @@
   "CALL_LINES": [
     "The ten-year closed Christmas Eve at 5.04%, up a basis point on the day and 54 bp over our 4.50 base: quote every deal off a 5% ten.",
     "Stocks closed the half day up 0.7% at 7,431 on the S&P with VIX at 14.82, and the ten-year still ticked higher: the equity rally did not buy us a cheaper rate.",
-    "Bonds are shut until Monday and FedWatch put a January hike at 85% on Wednesday: any rate not locked today rides through the long weekend."
+    "Bonds are shut until Monday and FedWatch has a January hike at 85%: any rate not locked today rides through the long weekend."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the short session at 5.04%, 54 basis points over our base, with the two-year at 4.85%, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
 }
