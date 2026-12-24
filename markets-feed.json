@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-24T14:05:30-05:00",
+  "GENERATED_AT": "2026-12-24T15:06:02-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -7,14 +7,16 @@
     "11:00a",
     "12:00p",
     "1:00p",
-    "2:00p"
+    "2:00p",
+    "3:00p"
   ],
   "TAPE_NOTES": [
     "tens open 5.03%, flat to Treasury close, as S&P adds 0.6% and VIX slips to 15.31",
     "tens ease a bp to 5.02% as S&P holds a 0.7% gain, VIX slips to 15.07, crude $80.94",
     "tens tick back to 5.03%, flat on the day, as S&P firms to +0.8% and VIX dips under 15",
     "tens pinned at 5.03% as S&P ends the half day +0.7%, VIX holds 14.98, crude $80.70",
-    "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93"
+    "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93",
+    "Treasury marks the ten-year at 5.04%, up a bp on the day, two-year slips to 4.85%"
   ],
   "MARKS": [
     {
@@ -24,18 +26,19 @@
     }
   ],
   "UST10": {
-    "close": 5.03,
-    "display": "5.03%",
-    "chg_bp": 0,
+    "close": 5.04,
+    "display": "5.04%",
+    "chg_bp": 1,
     "tape": [
       5.03,
       5.02,
       5.03,
       5.03,
-      5.03
+      5.03,
+      5.04
     ],
-    "as_of": "Dec 24 1:48p print",
-    "url": "https://finance.yahoo.com/quote/%5ETNX/"
+    "as_of": "Dec 24 close, per treasury.gov",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   "SPX": {
     "close": 7430.93,
@@ -44,6 +47,7 @@
       7425.34,
       7428.75,
       7434.87,
+      7430.93,
       7430.93,
       7430.93
     ],
@@ -518,8 +522,8 @@
     },
     {
       "sym": "10-YR",
-      "val": "5.03%",
-      "chg": 0,
+      "val": "5.04%",
+      "chg": 1,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -603,13 +607,13 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 24 1:48p print",
-      "url": "https://finance.yahoo.com/quote/%5ETNX/"
+      "as_of": "Dec 24 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "2-YR",
-      "val": "4.86%",
-      "chg": 1,
+      "val": "4.85%",
+      "chg": -1,
       "unit": " bp",
       "history": [
         4.67,
@@ -636,7 +640,7 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 23 close, per treasury.gov",
+      "as_of": "Dec 24 close, per treasury.gov",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -728,15 +732,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 24 1:49p print",
-      "url": "https://finance.yahoo.com/quote/%5ETYX/"
+      "as_of": "Dec 24 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
   "CURVE": {
-    "two": 4.86,
-    "ten": 5.03,
+    "two": 4.85,
+    "ten": 5.04,
     "thirty": 5.43,
-    "as_of": "Dec 24 1:48p print, 2-yr Dec 23 close, per treasury.gov"
+    "as_of": "Dec 24 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -876,9 +880,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year goes into Christmas at 5.03%, flat to Wednesday's Treasury close and 53 bp over our 4.50 base: quote every deal off a 5% ten.",
-    "Stocks closed the half day up 0.7% at 7,431 on the S&P with VIX at 14.82, and the ten-year did not move: the equity rally did not buy us a cheaper rate.",
+    "The ten-year closed Christmas Eve at 5.04%, up a basis point on the day and 54 bp over our 4.50 base: quote every deal off a 5% ten.",
+    "Stocks closed the half day up 0.7% at 7,431 on the S&P with VIX at 14.82, and the ten-year still ticked higher: the equity rally did not buy us a cheaper rate.",
     "Bonds are shut until Monday and FedWatch put a January hike at 85% on Wednesday: any rate not locked today rides through the long weekend."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year finishes the short session at 5.03%, 53 basis points over our base, with the two-year at 4.86% off Wednesday's close, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the short session at 5.04%, 54 basis points over our base, with the two-year at 4.85%, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
 }
