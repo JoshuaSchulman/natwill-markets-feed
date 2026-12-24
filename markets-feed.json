@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-24T07:05:39-05:00",
+  "GENERATED_AT": "2026-12-24T08:05:05-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 81.07,
-      "chg": -0.27,
+      "val": 80.78,
+      "chg": -0.63,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 24 6:54a print",
+      "as_of": "Dec 24 7:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 15.55,
-      "chg": -0.83,
+      "val": 15.61,
+      "chg": -0.45,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 24 6:49a print",
+      "as_of": "Dec 24 7:50a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -901,7 +901,7 @@
   "CALL_LINES": [
     "The ten-year closed Wednesday at 5.03%, up a bp and 53 bp over our 4.50 base: quote every deal off a 5% ten.",
     "Core PCE printed 3.4% for November and FedWatch puts a January hike at 85%: floating-rate debt gets more expensive before it gets cheaper.",
-    "Crude trades $81.07 and VIX sits at 15.55, with stocks closing at 1:00p and bonds at 2:00p today: get lock requests in this morning or carry the rate through Christmas."
+    "Crude trades $80.78 and VIX sits at 15.61, with stocks closing at 1:00p and bonds at 2:00p today: get lock requests in this morning or carry the rate through Christmas."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.03%, 53 basis points over our base, with the two-year at 4.86%, the thirty-year at 5.42%, crude at $81.07, and a January hike priced at 85%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.03%, 53 basis points over our base, with the two-year at 4.86%, the thirty-year at 5.42%, crude at $80.78, and a January hike priced at 85%."
 }
