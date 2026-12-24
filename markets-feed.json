@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-23T06:05:59-05:00",
+  "GENERATED_AT": "2026-12-24T06:06:30-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 81.62,
-      "chg": -3.23,
+      "val": 81.0,
+      "chg": -0.36,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 23 5:55a print",
+      "as_of": "Dec 24 5:56a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 17.22,
-      "chg": -0.75,
+      "val": 15.58,
+      "chg": -0.64,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 23 5:50a print",
+      "as_of": "Dec 24 5:51a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -616,8 +616,8 @@
     },
     {
       "sym": "2-YR",
-      "val": "4.85%",
-      "chg": -1,
+      "val": "4.86%",
+      "chg": 1,
       "unit": " bp",
       "history": [
         4.67,
@@ -644,13 +644,13 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 22 close, per treasury.gov",
+      "as_of": "Dec 23 close, per treasury.gov",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "30-YR",
-      "val": "5.41",
-      "chg": 0,
+      "val": "5.42",
+      "chg": 1,
       "unit": " bp",
       "history": [
         5.31,
@@ -736,7 +736,7 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 22 close, per treasury.gov",
+      "as_of": "Dec 23 close, per treasury.gov",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
@@ -800,9 +800,9 @@
       "fallback_as_of": null
     },
     "fedwatch": {
-      "value": null,
-      "as_of": "Dec 9 pending, unverified",
-      "url": "https://www.noradarealestate.com/blog/interest-rate-predictions-october-2026/"
+      "value": 85,
+      "as_of": "Dec 23, January hike, per CME FedWatch",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-preferred-core-inflation-metric-192015343.html"
     },
     "mode": "hybrid"
   },
@@ -863,6 +863,21 @@
       "tier1": false
     },
     {
+      "label": "Equities close early, 1:00p",
+      "at": "2026-12-24T13:00:00-05:00",
+      "tier1": false
+    },
+    {
+      "label": "Bond market closes early, 2:00p",
+      "at": "2026-12-24T14:00:00-05:00",
+      "tier1": false
+    },
+    {
+      "label": "Markets closed, Christmas Day",
+      "at": "2026-12-25T09:30:00-05:00",
+      "tier1": false
+    },
+    {
       "label": "FOMC minutes, December meeting",
       "at": "2026-12-30T14:00:00-05:00",
       "tier1": false
@@ -876,12 +891,17 @@
       "label": "December CPI",
       "at": "2027-01-13T08:30:00-05:00",
       "tier1": true
+    },
+    {
+      "label": "FOMC decision, January meeting",
+      "at": "2027-01-27T14:00:00-05:00",
+      "tier1": true
     }
   ],
   "CALL_LINES": [
-    "The ten-year enters Wednesday at Tuesday's 5.02% Treasury close, 52 bp over our 4.50 base and through the 4.85 tripwire: quote every deal off a 5% ten.",
-    "Crude gives back Tuesday's jump, down 3.2% to $81.62 overnight, and VIX eases to 17.22: helpful at the margin, but the ten-year sets our coupon.",
-    "PCE and GDP both hit at 8:30a today, with the two-year at 4.85% and 2s10s at 17 bp: floating buys no discount, so lock what pencils and reprice the rest after the print."
+    "The ten-year closed Wednesday at 5.03%, up a bp and 53 bp over our 4.50 base: quote every deal off a 5% ten.",
+    "Core PCE printed 3.4% for November and FedWatch puts a January hike at 85%: floating-rate debt gets more expensive before it gets cheaper.",
+    "Crude trades $81.00 and VIX sits at 15.58, with stocks closing at 1:00p and bonds at 2:00p today: get lock requests in this morning or carry the rate through Christmas."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 5.02% off Tuesday's Treasury close, 52 basis points over our base, with the two-year at 4.85%, the thirty-year at 5.41%, crude at $81.62, and PCE due at 8:30a today."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.03%, 53 basis points over our base, with the two-year at 4.86%, the thirty-year at 5.42%, crude at $81.00, and a January hike priced at 85%."
 }
