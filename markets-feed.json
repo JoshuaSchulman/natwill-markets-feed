@@ -1,12 +1,14 @@
 {
-  "GENERATED_AT": "2026-12-24T10:04:56-05:00",
+  "GENERATED_AT": "2026-12-24T11:05:46-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a"
+    "10:00a",
+    "11:00a"
   ],
   "TAPE_NOTES": [
-    "tens open 5.03%, flat to Treasury close, as S&P adds 0.6% and VIX slips to 15.31"
+    "tens open 5.03%, flat to Treasury close, as S&P adds 0.6% and VIX slips to 15.31",
+    "tens ease a bp to 5.02% as S&P holds a 0.7% gain, VIX slips to 15.07, crude $80.94"
   ],
   "MARKS": [
     {
@@ -16,29 +18,31 @@
     }
   ],
   "UST10": {
-    "close": 5.032,
-    "display": "5.03%",
-    "chg_bp": 0,
+    "close": 5.02,
+    "display": "5.02%",
+    "chg_bp": -1,
     "tape": [
-      5.03
+      5.03,
+      5.02
     ],
-    "as_of": "Dec 24 9:50a print",
+    "as_of": "Dec 24 10:49a print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7425.34,
+    "close": 7428.75,
     "prior_close": 7378.44,
     "tape": [
-      7425.34
+      7425.34,
+      7428.75
     ],
-    "as_of": "Dec 24 10:05a print",
+    "as_of": "Dec 24 11:04a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,425.34",
-      "chg": 0.64,
+      "val": "7,428.75",
+      "chg": 0.68,
       "unit": "%",
       "history": [
         7753.67,
@@ -128,13 +132,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 24 10:05a print",
+      "as_of": "Dec 24 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "25,223.32",
-      "chg": 0.78,
+      "val": "25,231.01",
+      "chg": 0.81,
       "unit": "%",
       "history": [
         27044.52,
@@ -224,13 +228,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 24 10:05a print",
+      "as_of": "Dec 24 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "50,427.81",
-      "chg": 0.64,
+      "val": "50,484.20",
+      "chg": 0.75,
       "unit": "%",
       "history": [
         51989.14,
@@ -320,13 +324,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 24 10:05a print",
+      "as_of": "Dec 24 11:04a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 80.6,
-      "chg": -0.85,
+      "val": 80.94,
+      "chg": -0.43,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -423,13 +427,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 24 9:55a print",
+      "as_of": "Dec 24 10:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 15.31,
-      "chg": -2.36,
+      "val": 15.07,
+      "chg": -3.89,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -497,13 +501,13 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 24 9:49a print",
+      "as_of": "Dec 24 10:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "5.03%",
-      "chg": 0,
+      "val": "5.02%",
+      "chg": -1,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -587,7 +591,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 24 9:50a print",
+      "as_of": "Dec 24 10:49a print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -625,8 +629,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.43",
-      "chg": 1,
+      "val": "5.42",
+      "chg": 0,
       "unit": " bp",
       "history": [
         5.31,
@@ -712,15 +716,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 24 9:50a print",
+      "as_of": "Dec 24 10:49a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.86,
-    "ten": 5.032,
-    "thirty": 5.431,
-    "as_of": "Dec 24 9:50a print, 2-yr Dec 23 close, per treasury.gov"
+    "ten": 5.02,
+    "thirty": 5.42,
+    "as_of": "Dec 24 10:49a print, 2-yr Dec 23 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -860,9 +864,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year opens Christmas Eve at 5.03%, flat to Wednesday's Treasury close and 53 bp over our 4.50 base: quote every deal off a 5% ten.",
-    "The S&P is up 0.6% at 7,425 and VIX sits at 15.31, and the ten-year has not moved: a calm tape is not buying us a cheaper rate.",
+    "The ten-year trades 5.02% this morning, a basis point under Wednesday's Treasury close and 52 bp over our 4.50 base: quote every deal off a 5% ten.",
+    "The S&P is up 0.7% at 7,429 and VIX is down to 15.07, and the ten-year has given back one basis point: the equity rally is not buying us a cheaper rate.",
     "FedWatch put a January hike at 85% on Wednesday, and bonds close at 2:00p today: get lock requests in now or carry the rate through Christmas."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 5.03% after the open, 53 basis points over our base, with the two-year at 4.86% off Wednesday's close, the thirty-year at 5.43%, crude at $80.60, and a January hike priced at 85%."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 5.02% late morning, 52 basis points over our base, with the two-year at 4.86% off Wednesday's close, the thirty-year at 5.42%, crude at $80.94, and a January hike priced at 85%."
 }
