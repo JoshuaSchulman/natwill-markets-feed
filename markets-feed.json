@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-24T17:05:03-05:00",
+  "GENERATED_AT": "2026-12-25T06:05:29-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -16,7 +16,7 @@
     "tens tick back to 5.03%, flat on the day, as S&P firms to +0.8% and VIX dips under 15",
     "tens pinned at 5.03% as S&P ends the half day +0.7%, VIX holds 14.98, crude $80.70",
     "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93",
-    "tens go out at 5.04%, up a bp, two-year at 4.85%, curve at 19 bp, S&P +0.7%"
+    "tens go out at 5.04%, up a bp, curve at 19 bp, S&P +0.7%, market closed for Christmas"
   ],
   "MARKS": [
     {
@@ -37,7 +37,7 @@
       5.03,
       5.04
     ],
-    "as_of": "Dec 24 close, per treasury.gov",
+    "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   "SPX": {
@@ -51,7 +51,7 @@
       7430.93,
       7430.93
     ],
-    "as_of": "Dec 24 close",
+    "as_of": "Dec 24 close, market closed Dec 25",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
@@ -148,7 +148,7 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 24 close",
+      "as_of": "Dec 24 close, market closed Dec 25",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
@@ -244,7 +244,7 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 24 close",
+      "as_of": "Dec 24 close, market closed Dec 25",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
@@ -340,7 +340,7 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 24 close",
+      "as_of": "Dec 24 close, market closed Dec 25",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
@@ -443,7 +443,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 24 1:44p print",
+      "as_of": "Dec 24 1:44p print, market closed Dec 25",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -517,7 +517,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 24 1:15p print",
+      "as_of": "Dec 24 1:15p print, market closed Dec 25",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -607,7 +607,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 24 close, per treasury.gov",
+      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -640,7 +640,7 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 24 close, per treasury.gov",
+      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -732,7 +732,7 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 24 close, per treasury.gov",
+      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
@@ -740,7 +740,7 @@
     "two": 4.85,
     "ten": 5.04,
     "thirty": 5.43,
-    "as_of": "Dec 24 close, per treasury.gov"
+    "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25"
   },
   "CURVE_2S10S": {
     "history": [
@@ -865,6 +865,11 @@
       "tier1": false
     },
     {
+      "label": "Markets closed, New Year's Day",
+      "at": "2027-01-01T09:30:00-05:00",
+      "tier1": false
+    },
+    {
       "label": "December payrolls",
       "at": "2027-01-08T08:30:00-05:00",
       "tier1": true
@@ -881,9 +886,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed Christmas Eve at 5.04%, up a basis point on the day and 54 bp over our 4.50 base: quote every deal off a 5% ten.",
+    "Markets are closed for Christmas. The ten-year stands at 5.04%, 54 bp over our 4.50 base: quote every deal off a 5% ten.",
     "Stocks closed the half day up 0.7% at 7,431 on the S&P with VIX at 14.82, and the ten-year still ticked higher: the equity rally did not buy us a cheaper rate.",
-    "Bonds are shut until Monday and FedWatch has a January hike at 85%: any rate not locked today rides through the long weekend."
+    "Bonds reopen Monday and FedWatch has a January hike at 85%: any rate not locked rides through the long weekend."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the short session at 5.04%, 54 basis points over our base, with the two-year at 4.85%, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
+  "FOOT_LINE": "Cost of capital sets our basis: markets are closed for Christmas with the ten-year at 5.04%, 54 basis points over our base, the two-year at 4.85%, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
 }
