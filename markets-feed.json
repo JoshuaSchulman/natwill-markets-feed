@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-25T16:05:16-05:00",
+  "GENERATED_AT": "2026-12-25T17:05:26-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -876,9 +876,9 @@
     }
   ],
   "CALL_LINES": [
-    "Markets are closed for Christmas. The ten-year stands at 5.04%, 54 bp over our 4.50 base: quote every deal off a 5% ten.",
-    "Stocks closed the half day up 0.7% at 7,431 on the S&P with VIX at 14.82, and the ten-year still ticked higher: the equity rally did not buy us a cheaper rate.",
-    "Bonds reopen Monday and FedWatch has a January hike at 85%: any rate not locked rides through the long weekend."
+    "Markets were closed today for Christmas. The ten-year holds at 5.04%, 54 bp over our 4.50 base: every deal gets quoted off a 5% ten.",
+    "The S&P closed the half day Thursday up 0.7% at 7,431 with VIX at 14.82, and the ten-year still rose a basis point: stocks rallied and our cost of capital did not improve.",
+    "Bonds reopen Monday with FedWatch at 85% for a January hike: any rate not locked rides through the weekend."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: markets are closed for Christmas with the ten-year at 5.04%, 54 basis points over our base, the two-year at 4.85%, the thirty-year at 5.43%, crude at $80.93, and a January hike priced at 85%."
 }
