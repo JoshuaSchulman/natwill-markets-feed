@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-25T13:05:23-05:00",
+  "GENERATED_AT": "2026-12-25T14:05:23-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -16,7 +16,7 @@
     "tens tick back to 5.03%, flat on the day, as S&P firms to +0.8% and VIX dips under 15",
     "tens pinned at 5.03% as S&P ends the half day +0.7%, VIX holds 14.98, crude $80.70",
     "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93",
-    "tens go out at 5.04%, up a bp, curve at 19 bp, S&P +0.7%, market closed for Christmas"
+    "tens go out at 5.04%, up a bp, curve at 19 bp, S&P +0.7%, closed Friday for Christmas"
   ],
   "MARKS": [
     {
@@ -844,11 +844,6 @@
     }
   ],
   "EVENTS": [
-    {
-      "label": "Bond market closes early, 2:00p",
-      "at": "2026-12-24T14:00:00-05:00",
-      "tier1": false
-    },
     {
       "label": "Markets closed, Christmas Day",
       "at": "2026-12-25T09:30:00-05:00",
