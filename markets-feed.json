@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-28T06:06:10-05:00",
+  "GENERATED_AT": "2026-12-28T07:06:09-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -345,8 +345,8 @@
     },
     {
       "sym": "WTI",
-      "val": 81.14,
-      "chg": 0.26,
+      "val": 81.26,
+      "chg": 0.41,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -443,13 +443,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 28 5:54a print",
+      "as_of": "Dec 28 6:54a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 14.82,
-      "chg": -5.48,
+      "val": 17.19,
+      "chg": 15.99,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -517,7 +517,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 24 1:15p print, unverified",
+      "as_of": "Dec 28 6:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -612,7 +612,7 @@
     },
     {
       "sym": "2-YR",
-      "val": "4.85%",
+      "val": "4.84%",
       "chg": -1,
       "unit": " bp",
       "history": [
@@ -640,13 +640,13 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 28 4:26a print",
+      "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
     },
     {
       "sym": "30-YR",
       "val": "5.43",
-      "chg": 1,
+      "chg": 0,
       "unit": " bp",
       "history": [
         5.31,
@@ -732,8 +732,8 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 28 4:26a print",
+      "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
     }
   ],
   "CURVE": {
@@ -845,8 +845,18 @@
   ],
   "EVENTS": [
     {
+      "label": "Advance goods trade and inventories, November",
+      "at": "2026-12-28T08:30:00-05:00",
+      "tier1": false
+    },
+    {
       "label": "FOMC minutes, December meeting",
       "at": "2026-12-30T14:00:00-05:00",
+      "tier1": false
+    },
+    {
+      "label": "Bond market early close, New Year's Eve",
+      "at": "2026-12-31T14:00:00-05:00",
       "tier1": false
     },
     {
@@ -872,8 +882,8 @@
   ],
   "CALL_LINES": [
     "The ten-year enters Monday at Thursday's 5.04% Treasury close, 54 bp over our 4.50 base and through the 4.85 tripwire: quote this week off a 5% ten.",
-    "S&P futures are down about 0.6% before the open on the U.S. strike on Cuba, and crude is only up 0.3% at $81.14: oil is not moving our cost of capital this morning.",
+    "VIX is up 16% to 17.19 and S&P futures are down about 0.6% on the U.S. strike on Cuba, but the two-year is only a bp lower at 4.84%: the scare is not buying us cheaper debt.",
     "Fed minutes land Wednesday at 2:00p with a January hike priced at 85% as of Thursday: lock anything that pencils at a 5% ten before then."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 5.04% off Thursday's Treasury close, 54 basis points over our base, with the two-year at 4.85%, the thirty-year at 5.43%, crude at $81.14, and Fed minutes due Wednesday."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year sits at 5.04% off Thursday's Treasury close, 54 basis points over our base, with the two-year at 4.84%, the thirty-year at 5.43%, crude at $81.26, VIX at 17.19, and Fed minutes due Wednesday."
 }
