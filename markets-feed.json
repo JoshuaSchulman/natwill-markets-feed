@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-31T16:05:06-05:00",
+  "GENERATED_AT": "2026-12-31T17:05:52-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -18,7 +18,7 @@
     "tens tick up to 5.19% an hour from the bond close, twos 4.97%, S&P off 1.4%",
     "tens push to 5.21% into the early bond close, S&P trims its loss to 1.2%, VIX 18.72",
     "tens ease to 5.20% after the early bond close, S&P loss narrows to 1.1%, VIX 18.41",
-    "tens go out at 5.21%, up 15 bp, two-year at 4.98%, S&P trims its loss to 0.9%"
+    "tens go out at 5.21%, up 15 bp, twos 4.98%, S&P trims its loss to 0.9%, VIX 17.69"
   ],
   "MARKS": [
     {
@@ -349,8 +349,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.7,
-      "chg": 5.68,
+      "val": 80.63,
+      "chg": 5.59,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -447,13 +447,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 31 3:04p print",
+      "as_of": "Dec 31 4:04p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 18.04,
-      "chg": 7.25,
+      "val": 17.69,
+      "chg": 5.17,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 31 3:50p print",
+      "as_of": "Dec 31 close",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -882,8 +882,8 @@
   ],
   "CALL_LINES": [
     "The ten-year closed the year at 5.21%, up 15 bp on the day and 71 bp over our 4.50 base: quote every deal off a 5.21% ten.",
-    "The whole curve finished higher: the two-year at 4.98%, up 15 bp, and the thirty-year at 5.59%, up 12 bp, with crude up 5.7% to $80.70 on the Iran report and the S&P down 0.9% at 7,266.",
+    "The whole curve finished higher: the two-year at 4.98%, up 15 bp, and the thirty-year at 5.59%, up 12 bp, with crude up 5.6% to $80.63 on the Iran report and the S&P down 0.9% at 7,266.",
     "Bonds are shut until Monday, with a January hike priced at 85% as of Wednesday: anything not locked carries the rate risk through the long weekend."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the year at 5.21%, 71 basis points over our base, with the two-year at 4.98%, the thirty-year at 5.59%, crude at $80.70, the S&P down 0.9%, and no bond trading until Monday."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the year at 5.21%, 71 basis points over our base, with the two-year at 4.98%, the thirty-year at 5.59%, crude at $80.63, the S&P down 0.9%, and no bond trading until Monday."
 }
