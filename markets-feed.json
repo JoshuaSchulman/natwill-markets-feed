@@ -1,22 +1,12 @@
 {
-  "GENERATED_AT": "2026-12-31T09:06:07-05:00",
+  "GENERATED_AT": "2026-12-31T10:06:37-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
-    "10:00a",
-    "11:00a",
-    "12:00p",
-    "1:00p",
-    "2:00p",
-    "3:00p"
+    "10:00a"
   ],
   "TAPE_NOTES": [
-    "tens open 5.03%, flat to Treasury close, as S&P adds 0.6% and VIX slips to 15.31",
-    "tens ease a bp to 5.02% as S&P holds a 0.7% gain, VIX slips to 15.07, crude $80.94",
-    "tens tick back to 5.03%, flat on the day, as S&P firms to +0.8% and VIX dips under 15",
-    "tens pinned at 5.03% as S&P ends the half day +0.7%, VIX holds 14.98, crude $80.70",
-    "tens finish the short session at 5.03%, never left a 2 bp range, crude firms to $80.93",
-    "tens go out at 5.04%, up a bp, curve at 19 bp, S&P +0.7%, market closed for Christmas"
+    "tens gap up 12 bp to 5.18% as crude jumps ~5% on Iran report, S&P off 0.5%, VIX 17.93"
   ],
   "MARKS": [
     {
@@ -26,39 +16,29 @@
     }
   ],
   "UST10": {
-    "close": 5.04,
-    "display": "5.04%",
-    "chg_bp": 1,
+    "close": 5.18,
+    "display": "5.18%",
+    "chg_bp": 12,
     "tape": [
-      5.03,
-      5.02,
-      5.03,
-      5.03,
-      5.03,
-      5.04
+      5.18
     ],
-    "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
-    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    "as_of": "Dec 31 9:49a print",
+    "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7430.93,
-    "prior_close": 7378.44,
+    "close": 7298.38,
+    "prior_close": 7331.44,
     "tape": [
-      7425.34,
-      7428.75,
-      7434.87,
-      7430.93,
-      7430.93,
-      7430.93
+      7298.38
     ],
-    "as_of": "Dec 24 close, market closed Dec 25",
+    "as_of": "Dec 31 10:04a print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,430.93",
-      "chg": 0.71,
+      "val": "7,298.38",
+      "chg": -0.45,
       "unit": "%",
       "history": [
         7753.67,
@@ -148,13 +128,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 24 close, market closed Dec 25",
+      "as_of": "Dec 31 10:04a print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "25,187.15",
-      "chg": 0.63,
+      "val": "24,584.20",
+      "chg": -0.59,
       "unit": "%",
       "history": [
         27044.52,
@@ -244,13 +224,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 24 close, market closed Dec 25",
+      "as_of": "Dec 31 10:04a print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "50,539.15",
-      "chg": 0.86,
+      "val": "49,695.10",
+      "chg": -0.54,
       "unit": "%",
       "history": [
         51989.14,
@@ -340,13 +320,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 24 close, market closed Dec 25",
+      "as_of": "Dec 31 10:04a print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 80.71,
-      "chg": 5.7,
+      "val": 80.39,
+      "chg": 5.28,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -443,13 +423,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 31 8:04a print",
+      "as_of": "Dec 31 9:04a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 17.75,
-      "chg": 5.53,
+      "val": 17.93,
+      "chg": 6.6,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -517,13 +497,13 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 31 8:49a print",
+      "as_of": "Dec 31 9:49a print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "5.04%",
-      "chg": 1,
+      "val": "5.18%",
+      "chg": 12,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -607,13 +587,13 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 31 9:49a print",
+      "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
       "sym": "2-YR",
-      "val": "4.81%",
-      "chg": 5,
+      "val": "4.83%",
+      "chg": -2,
       "unit": " bp",
       "history": [
         4.67,
@@ -640,13 +620,13 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 31 3:51a print",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      "as_of": "Dec 30 close, per treasury.gov",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
       "sym": "30-YR",
-      "val": "5.54",
-      "chg": 7,
+      "val": "5.57",
+      "chg": 10,
       "unit": " bp",
       "history": [
         5.31,
@@ -732,15 +712,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 31 8:49a print",
+      "as_of": "Dec 31 9:49a print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
-    "two": 4.85,
-    "ten": 5.04,
-    "thirty": 5.43,
-    "as_of": "Dec 24 close, per treasury.gov, market closed Dec 25"
+    "two": 4.83,
+    "ten": 5.18,
+    "thirty": 5.57,
+    "as_of": "Dec 31 9:49a print, 2-yr Dec 30 close, per treasury.gov"
   },
   "CURVE_2S10S": {
     "history": [
@@ -881,9 +861,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is at 5.14% ahead of the open, up 8 bp from Wednesday's 5.06% close: quote today off a 5.14% ten, 64 bp over our 4.50 base.",
-    "Crude is up 5.7% to $80.71 on a report that Washington is weighing new strikes on Iran, VIX is up to 17.75, and the thirty-year is up 7 bp to 5.54%: long money costs more this morning.",
-    "Jobless claims came in at 188,000, up 6,000, no relief for rates, with a January hike priced at 85%: bonds close at 2:00p and stay shut tomorrow, so get any lock done this morning, the next window is Monday."
+    "The ten-year is at 5.18% after the open, up 12 bp from Wednesday's 5.06% close: quote today off a 5.18% ten, 68 bp over our 4.50 base.",
+    "Crude is up 5.3% to $80.39 on a report that Washington is weighing new strikes on Iran, and the thirty-year is up 10 bp to 5.57%: stocks are down and bonds are not catching a bid, so long money costs more.",
+    "Bonds close at 2:00p and stay shut tomorrow, with a January hike priced at 85%: lock before the early close or carry the rate risk to Monday."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.06%, 56 basis points over our base, and trades at 5.14% ahead of the open, with the two-year last at 4.81% before dawn, the thirty-year at 5.54%, crude at $80.71, VIX at 17.75, and a 2:00p bond close today."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year trades 5.18% after the open, 68 basis points over our base, with the two-year at 4.83% off Wednesday's close, the thirty-year at 5.57%, crude at $80.39, VIX at 17.93, and a 2:00p bond close today."
 }
