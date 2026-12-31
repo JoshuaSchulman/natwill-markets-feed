@@ -1,18 +1,20 @@
 {
-  "GENERATED_AT": "2026-12-31T13:04:59-05:00",
+  "GENERATED_AT": "2026-12-31T14:05:40-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
     "10:00a",
     "11:00a",
     "12:00p",
-    "1:00p"
+    "1:00p",
+    "2:00p"
   ],
   "TAPE_NOTES": [
     "tens gap up 12 bp to 5.18% as crude jumps ~5% on Iran report, S&P off 0.5%, VIX 17.93",
     "tens pinned at 5.18% as crude extends to $81.27, S&P slides to 1.0% down, Nasdaq off 1.3%",
     "tens stuck at 5.18% two hours from the bond close, S&P off 1.2%, VIX up to 18.63",
-    "tens tick up to 5.19% an hour from the bond close, twos 4.97%, S&P off 1.4%"
+    "tens tick up to 5.19% an hour from the bond close, twos 4.97%, S&P off 1.4%",
+    "tens push to 5.21% into the early bond close, S&P trims its loss to 1.2%, VIX 18.72"
   ],
   "MARKS": [
     {
@@ -22,35 +24,37 @@
     }
   ],
   "UST10": {
-    "close": 5.19,
-    "display": "5.19%",
-    "chg_bp": 13,
+    "close": 5.21,
+    "display": "5.21%",
+    "chg_bp": 15,
     "tape": [
       5.18,
       5.18,
       5.18,
-      5.19
+      5.19,
+      5.21
     ],
-    "as_of": "Dec 31 12:49p print",
+    "as_of": "Dec 31 1:49p print",
     "url": "https://finance.yahoo.com/quote/%5ETNX/"
   },
   "SPX": {
-    "close": 7229.8,
+    "close": 7241.02,
     "prior_close": 7331.44,
     "tape": [
       7298.38,
       7255.86,
       7246.4,
-      7229.8
+      7229.8,
+      7241.02
     ],
-    "as_of": "Dec 31 1:04p print",
+    "as_of": "Dec 31 2:04p print",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
     {
       "sym": "S&P 500",
-      "val": "7,229.80",
-      "chg": -1.39,
+      "val": "7,241.02",
+      "chg": -1.23,
       "unit": "%",
       "history": [
         7753.67,
@@ -140,13 +144,13 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 31 1:04p print",
+      "as_of": "Dec 31 2:04p print",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
       "sym": "NASDAQ",
-      "val": "24,332.32",
-      "chg": -1.61,
+      "val": "24,380.47",
+      "chg": -1.41,
       "unit": "%",
       "history": [
         27044.52,
@@ -236,13 +240,13 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 31 1:04p print",
+      "as_of": "Dec 31 2:04p print",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
       "sym": "DOW",
-      "val": "49,311.85",
-      "chg": -1.3,
+      "val": "49,385.65",
+      "chg": -1.15,
       "unit": "%",
       "history": [
         51989.14,
@@ -332,13 +336,13 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 31 1:05p print",
+      "as_of": "Dec 31 2:04p print",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
       "sym": "WTI",
-      "val": 80.94,
-      "chg": 6.0,
+      "val": 80.56,
+      "chg": 5.5,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -435,13 +439,13 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 31 12:04p print",
+      "as_of": "Dec 31 1:04p print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
       "sym": "VIX",
-      "val": 18.63,
-      "chg": 10.77,
+      "val": 18.72,
+      "chg": 11.3,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -509,13 +513,13 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 31 11:50a print, 12:49p print unverified",
+      "as_of": "Dec 31 1:49p print",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
       "sym": "10-YR",
-      "val": "5.19%",
-      "chg": 13,
+      "val": "5.21%",
+      "chg": 15,
       "unit": " bp",
       "inverse": true,
       "history": [
@@ -599,7 +603,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 31 12:49p print",
+      "as_of": "Dec 31 1:49p print",
       "url": "https://finance.yahoo.com/quote/%5ETNX/"
     },
     {
@@ -637,8 +641,8 @@
     },
     {
       "sym": "30-YR",
-      "val": "5.57",
-      "chg": 10,
+      "val": "5.58",
+      "chg": 11,
       "unit": " bp",
       "history": [
         5.31,
@@ -724,15 +728,15 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 31 12:49p print",
+      "as_of": "Dec 31 1:48p print",
       "url": "https://finance.yahoo.com/quote/%5ETYX/"
     }
   ],
   "CURVE": {
     "two": 4.97,
-    "ten": 5.19,
-    "thirty": 5.57,
-    "as_of": "Dec 31 12:49p print, 2-yr intraday print, per CNBC"
+    "ten": 5.21,
+    "thirty": 5.58,
+    "as_of": "Dec 31 1:49p print, 2-yr intraday print, per CNBC"
   },
   "CURVE_2S10S": {
     "history": [
@@ -837,11 +841,6 @@
   ],
   "EVENTS": [
     {
-      "label": "FOMC minutes, December meeting",
-      "at": "2026-12-30T14:00:00-05:00",
-      "tier1": false
-    },
-    {
       "label": "Initial jobless claims",
       "at": "2026-12-31T08:30:00-05:00",
       "tier1": false
@@ -873,9 +872,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year is at 5.19% at 1:00p, up 13 bp from Wednesday's 5.06% close: quote today off a 5.19% ten, 69 bp over our 4.50 base.",
-    "The front end is moving with it: the two-year is up 14 bp to 4.97%, the thirty-year is up 10 bp to 5.57%, crude is up 6.0% to $80.94 on the Iran report, and the S&P is down 1.4%.",
-    "Bonds close at 2:00p and stay shut tomorrow, with a January hike priced at 85% as of Wednesday: lock in the next hour or carry the rate risk to Monday."
+    "The ten-year is at 5.21% into the 2:00p bond close, up 15 bp from Wednesday's 5.06% close: quote today off a 5.21% ten, 71 bp over our 4.50 base.",
+    "Long money costs more with it: the thirty-year is up 11 bp to 5.58%, the two-year last printed 4.97%, crude is up 5.5% to $80.56 on the Iran report, and the S&P is down 1.2%.",
+    "The bond market's early close was 2:00p and it stays shut tomorrow, with a January hike priced at 85% as of Wednesday: anything not locked carries the rate risk to Monday."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is 5.19% at 1:00p, 69 basis points over our base, with the two-year at 4.97%, the thirty-year at 5.57%, crude at $80.94, the S&P down 1.4%, and a 2:00p bond close today."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year is 5.21% into the early bond close, 71 basis points over our base, with the two-year at 4.97%, the thirty-year at 5.58%, crude at $80.56, the S&P down 1.2%, and no bond trading until Monday."
 }
