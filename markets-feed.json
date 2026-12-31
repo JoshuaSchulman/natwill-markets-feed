@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-31T06:05:05-05:00",
+  "GENERATED_AT": "2026-12-31T07:06:26-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -345,8 +345,8 @@
     },
     {
       "sym": "WTI",
-      "val": 80.55,
-      "chg": 5.4,
+      "val": 81.06,
+      "chg": 6.07,
       "unit": "%",
       "inverse": true,
       "history": [
@@ -443,7 +443,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 31 5:04a print",
+      "as_of": "Dec 31 6:04a print",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -517,7 +517,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 30 close",
+      "as_of": "Dec 30 close, unverified",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -612,8 +612,8 @@
     },
     {
       "sym": "2-YR",
-      "val": "4.83%",
-      "chg": -2,
+      "val": "4.81%",
+      "chg": 5,
       "unit": " bp",
       "history": [
         4.67,
@@ -640,13 +640,13 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 30 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 31 3:51a print",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     },
     {
       "sym": "30-YR",
-      "val": "5.47",
-      "chg": 1,
+      "val": "5.56",
+      "chg": 8,
       "unit": " bp",
       "history": [
         5.31,
@@ -732,8 +732,8 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 30 close, per treasury.gov",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      "as_of": "Dec 31 3:51a print",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     }
   ],
   "CURVE": {
@@ -876,9 +876,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed Wednesday at 5.06% on the Treasury curve and CNBC had it at 5.14% before dawn: quote today off a 5.15% ten, 65 bp over our 4.50 base.",
-    "Crude is up 5.4% to $80.55 on a report that Washington is weighing new strikes on Iran: oil is pushing long rates up, and that lands straight in our debt cost.",
+    "The ten-year was at 5.14% before dawn, up 8 bp on the CNBC quote after a 5.06% Treasury close Wednesday: quote today off a 5.15% ten, 65 bp over our 4.50 base.",
+    "Crude is up 6.1% to $81.06 on a report that Washington is weighing new strikes on Iran, and the thirty-year is up 8 bp to 5.56%: long money costs more this morning.",
     "Bonds close at 2:00p today and stay shut tomorrow, with a January hike priced at 85%: get any lock done this morning, the next window is Monday."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.06%, 56 basis points over our base, with the two-year at 4.83%, the thirty-year at 5.47%, VIX at 16.82, crude at $80.55 this morning, and a 2:00p bond close today."
+  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed Wednesday at 5.06%, 56 basis points over our base, and traded at 5.14% before dawn, with the two-year at 4.81%, the thirty-year at 5.56%, crude at $81.06, and a 2:00p bond close today."
 }
