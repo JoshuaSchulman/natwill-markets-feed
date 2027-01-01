@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2027-01-01T06:05:41-05:00",
+  "GENERATED_AT": "2027-01-01T07:05:46-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -803,8 +803,8 @@
     },
     "fedwatch": {
       "value": 85,
-      "as_of": "Dec 30, January hike, per CME FedWatch",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+      "as_of": "Dec 31, January hike, per CME FedWatch",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
     },
     "mode": "hybrid"
   },
@@ -888,7 +888,7 @@
   "CALL_LINES": [
     "Markets are closed for New Year's Day: the ten-year stands at its 5.21% year-end close, 71 bp over our 4.50 base, and that is the number to quote off until Monday.",
     "The last session pushed the whole curve higher: the two-year up 15 bp to 4.98%, the thirty-year up 12 bp to 5.59%, with crude up 5.6% to $80.63 and the S&P down 0.9% to 7,266.",
-    "A January hike was priced at 85% as of Wednesday, with December payrolls on Jan 8 and CPI on Jan 13 ahead of the Jan 27 Fed decision: anything not locked carries that rate risk."
+    "A January hike was priced above 85% as of Thursday, with December payrolls on Jan 8 and CPI on Jan 13 ahead of the Jan 27 Fed decision: anything not locked carries that rate risk."
   ],
   "FOOT_LINE": "Cost of capital sets our basis: markets are closed today, the ten-year stands at 5.21%, 71 basis points over our base, with the two-year at 4.98%, the thirty-year at 5.59%, and trading back on Monday."
 }
