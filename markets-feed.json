@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2026-12-31T17:05:52-05:00",
+  "GENERATED_AT": "2027-01-01T06:05:41-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -18,7 +18,7 @@
     "tens tick up to 5.19% an hour from the bond close, twos 4.97%, S&P off 1.4%",
     "tens push to 5.21% into the early bond close, S&P trims its loss to 1.2%, VIX 18.72",
     "tens ease to 5.20% after the early bond close, S&P loss narrows to 1.1%, VIX 18.41",
-    "tens go out at 5.21%, up 15 bp, twos 4.98%, S&P trims its loss to 0.9%, VIX 17.69"
+    "tens go out at 5.21%, up 15 bp, S&P down 0.9%, VIX 17.69, markets shut until Monday"
   ],
   "MARKS": [
     {
@@ -40,7 +40,7 @@
       5.2,
       5.21
     ],
-    "as_of": "Dec 31 close, per treasury.gov",
+    "as_of": "Dec 31 close, per treasury.gov, market closed Jan 1",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   "SPX": {
@@ -55,7 +55,7 @@
       7252.46,
       7265.61
     ],
-    "as_of": "Dec 31 close",
+    "as_of": "Dec 31 close, market closed Jan 1",
     "url": "https://finance.yahoo.com/quote/%5EGSPC/"
   },
   "QUOTES": [
@@ -152,7 +152,7 @@
         7258.07,
         7046.57
       ],
-      "as_of": "Dec 31 close",
+      "as_of": "Dec 31 close, market closed Jan 1",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/"
     },
     {
@@ -248,7 +248,7 @@
         24063.38,
         23334.34
       ],
-      "as_of": "Dec 31 close",
+      "as_of": "Dec 31 close, market closed Jan 1",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/"
     },
     {
@@ -344,7 +344,7 @@
         50735.17,
         49148.59
       ],
-      "as_of": "Dec 31 close",
+      "as_of": "Dec 31 close, market closed Jan 1",
       "url": "https://finance.yahoo.com/quote/%5EDJI/"
     },
     {
@@ -447,7 +447,7 @@
         100.01,
         100.95
       ],
-      "as_of": "Dec 31 4:04p print",
+      "as_of": "Dec 31 4:04p print, market closed Jan 1",
       "url": "https://finance.yahoo.com/quote/CL%3DF/"
     },
     {
@@ -521,7 +521,7 @@
         16.68,
         21.5
       ],
-      "as_of": "Dec 31 close",
+      "as_of": "Dec 31 close, market closed Jan 1",
       "url": "https://finance.yahoo.com/quote/%5EVIX/"
     },
     {
@@ -611,7 +611,7 @@
         4.92,
         4.93
       ],
-      "as_of": "Dec 31 close, per treasury.gov",
+      "as_of": "Dec 31 close, per treasury.gov, market closed Jan 1",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -644,7 +644,7 @@
         4.78,
         4.78
       ],
-      "as_of": "Dec 31 close, per treasury.gov",
+      "as_of": "Dec 31 close, per treasury.gov, market closed Jan 1",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {
@@ -736,7 +736,7 @@
         5.31,
         5.3
       ],
-      "as_of": "Dec 31 close, per treasury.gov",
+      "as_of": "Dec 31 close, per treasury.gov, market closed Jan 1",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
@@ -744,7 +744,7 @@
     "two": 4.98,
     "ten": 5.21,
     "thirty": 5.59,
-    "as_of": "Dec 31 close, per treasury.gov"
+    "as_of": "Dec 31 close, per treasury.gov, market closed Jan 1"
   },
   "CURVE_2S10S": {
     "history": [
@@ -865,6 +865,11 @@
       "tier1": false
     },
     {
+      "label": "Stock and bond markets reopen",
+      "at": "2027-01-04T09:30:00-05:00",
+      "tier1": false
+    },
+    {
       "label": "December payrolls",
       "at": "2027-01-08T08:30:00-05:00",
       "tier1": true
@@ -881,9 +886,9 @@
     }
   ],
   "CALL_LINES": [
-    "The ten-year closed the year at 5.21%, up 15 bp on the day and 71 bp over our 4.50 base: quote every deal off a 5.21% ten.",
-    "The whole curve finished higher: the two-year at 4.98%, up 15 bp, and the thirty-year at 5.59%, up 12 bp, with crude up 5.6% to $80.63 on the Iran report and the S&P down 0.9% at 7,266.",
-    "Bonds are shut until Monday, with a January hike priced at 85% as of Wednesday: anything not locked carries the rate risk through the long weekend."
+    "Markets are closed for New Year's Day: the ten-year stands at its 5.21% year-end close, 71 bp over our 4.50 base, and that is the number to quote off until Monday.",
+    "The last session pushed the whole curve higher: the two-year up 15 bp to 4.98%, the thirty-year up 12 bp to 5.59%, with crude up 5.6% to $80.63 and the S&P down 0.9% to 7,266.",
+    "A January hike was priced at 85% as of Wednesday, with December payrolls on Jan 8 and CPI on Jan 13 ahead of the Jan 27 Fed decision: anything not locked carries that rate risk."
   ],
-  "FOOT_LINE": "Cost of capital sets our basis: the ten-year closed the year at 5.21%, 71 basis points over our base, with the two-year at 4.98%, the thirty-year at 5.59%, crude at $80.63, the S&P down 0.9%, and no bond trading until Monday."
+  "FOOT_LINE": "Cost of capital sets our basis: markets are closed today, the ten-year stands at 5.21%, 71 basis points over our base, with the two-year at 4.98%, the thirty-year at 5.59%, and trading back on Monday."
 }
