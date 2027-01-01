@@ -1,5 +1,5 @@
 {
-  "GENERATED_AT": "2027-01-01T08:05:29-05:00",
+  "GENERATED_AT": "2027-01-01T09:05:14-05:00",
   "UNDERWRITING_BASE_10YR": 4.5,
   "LOCK_TRIGGER_BP": 20,
   "TAPE_TIMES": [
@@ -849,11 +849,6 @@
     }
   ],
   "EVENTS": [
-    {
-      "label": "Initial jobless claims",
-      "at": "2026-12-31T08:30:00-05:00",
-      "tier1": false
-    },
     {
       "label": "Bond market early close, New Year's Eve",
       "at": "2026-12-31T14:00:00-05:00",
